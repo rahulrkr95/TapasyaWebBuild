@@ -1,0 +1,92 @@
+# Keep Assets (including .meta files), Packages, and ProjectSettings in Git.
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Pp]rofiler[Cc]aptures/
+/.utmp/
+/[Aa]rtifacts/[Bb]uild[Cc]ache/
+
+# Unity recovery data and generated player/debug output
+/.crashlytics/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+
+# Local version-control and IDE state
+/.plastic/
+/.vs/
+/.idea/
+/.vscode/
+/.gradle/
+/ExportedObj/
+/.consulo/
+/.fleet/
+
+# Rider's generated Unity editor integration
+/Assets/Plugins/Editor/JetBrains*
+
+# Unity-generated solution and project files
+/*.csproj
+/*.unityproj
+/*.sln
+/*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.sln.docstates
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity diagnostics and build artifacts
+/sysinfo.txt
+/sysinfo.txt.meta
+/crashlytics-build.properties
+/TestResults/
+/TestResults.xml
+/TestResults.xml.meta
+*.apk
+*.aab
+*.app
+*.ipa
+*.apk.meta
+*.aab.meta
+*.ipa.meta
+~UnityDirMonSyncFile~*
+
+# Generated Addressables output (keep source settings and assets)
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/StreamingAssets/aa/
+/Assets/StreamingAssets/aa.meta
+
+# Legacy Asset Store tooling
+/Assets/AssetStoreTools/
+/Assets/AssetStoreTools.meta
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+
+# Blender automatic backups
+*.blend[0-9]*
+*.blend[0-9]*.meta
+
+/AgentArtifacts/
