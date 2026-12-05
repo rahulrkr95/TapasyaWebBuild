@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 99a3c542413d4f96aec3313f967fb212
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 323395
+  packageName: Superhero Basic
+  packageVersion: 2.0.0
+  assetPath: Assets/Forge Horizon/Superhero Basic/Animations/FlyLeft.anim
+  uploadId: 1048464

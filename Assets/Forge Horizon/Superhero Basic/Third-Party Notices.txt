@@ -1,0 +1,7 @@
+THIRD-PARTY NOTICES
+
+This asset package does not contain any third-party components, libraries, fonts, audio, or other assets requiring separate licensing or attribution.
+
+All included content is original work created by the publisher.
+
+No additional third-party licenses apply.

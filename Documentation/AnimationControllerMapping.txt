@@ -1,0 +1,58 @@
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Blend Tree | Idle | Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Blend Tree | Walk_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Blend Tree | Run_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Target Directional Movement | Idle | Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Target Directional Movement | Walk_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Target Directional Movement | Walk Backward | Assets/Animations/Player/Locomotion/Walk_Backward.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Target Directional Movement | Strafe Left | Assets/Animations/Player/Locomotion/Strafe_Left.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Target Movement Selector > Target Directional Movement | Strafe Right | Assets/Animations/Player/Locomotion/Strafe_Right.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Blend Tree | Fight_Idle | Assets/Animations/Player/Combat/Unarmed/Brawler/Fight_Idle.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Blend Tree | Walk_F | Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_F.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Blend Tree | Run_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Target Directional Movement | Fight_Idle | Assets/Animations/Player/Combat/Unarmed/Brawler/Fight_Idle.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Target Directional Movement | Walk_F | Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_F.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Target Directional Movement | Walk_B | Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_B.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Target Directional Movement | Strafe Left | Assets/Animations/Player/Locomotion/Strafe_Left.fbx
+Base Layer.Idle Walk Run Blend > Weapon Style Selector > Unarmed Target Movement Selector > Unarmed Target Directional Movement | Strafe Right | Assets/Animations/Player/Locomotion/Strafe_Right.fbx
+Base Layer.InAir | InAir | Assets/Animations/Player/Locomotion/StarterAssets/Jump--InAir.anim.fbx
+Base Layer.JumpLand > Blend Tree | JumpLand | Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx
+Base Layer.JumpLand > Blend Tree | Walk_N_Land | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N_Land.anim.fbx
+Base Layer.JumpLand > Blend Tree | Run_N_Land | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N_Land.anim.fbx
+Base Layer.JumpStart | JumpStart | Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx
+Base Layer.Combat.Light1 | Axe_Light_01 | Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx
+Base Layer.Combat.Light2 | Axe_Light_02 | Assets/Animations/Player/Combat/Light/Axe_Light_02.fbx
+Base Layer.Combat.Light3 | Axe_Light_03 | Assets/Animations/Player/Combat/Light/Axe_Light_03.fbx
+Base Layer.Combat.Heavy | Axe_Heavy | Assets/Animations/Player/Combat/Heavy/Axe_Heavy.fbx
+Base Layer.Combat.Dodge | Dodge_Roll | Assets/AnimationArchive/Unused/Player/Combat/Dodge/Dodge_Roll.fbx
+Base Layer.Combat.Block | Axe_Block | Assets/Animations/Player/Combat/Defense/Axe_Block.fbx
+Base Layer.Combat.CounterKick | Counter Kick | Assets/Animations/Player/Combat/Counter/Counter_Kick.fbx
+Base Layer.Combat.CounterJab | Counter Axe Jab | Assets/Animations/Player/Combat/Counter/Counter_AxeJab.fbx
+Base Layer.Combat.Knockdown | HumanM@CombatDeath01 | Assets/Animations/Enemies/HumanM@CombatDeath01.fbx
+Base Layer.Combat.GetUp | HumanM@CombatDeath01 | Assets/Animations/Enemies/HumanM@CombatDeath01.fbx
+Base Layer.Combat.Stagger | Hit_B | Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_B.fbx
+Base Layer.Combat.SlashAdvance | Slash Advance | Assets/Animations/Player/Combat/Heavy/Slash_Advance.fbx
+Base Layer.Combat.FistHook | Atk_P_1 | Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_1.fbx
+Base Layer.Combat.FistKnee | Atk_K_1 | Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_1.fbx
+Base Layer.Combat.FistHookReturn | Atk_P_2 | Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_2.fbx
+Base Layer.Combat.FistRoundhouse | Atk_K_2 | Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_2.fbx
+Base Layer.Combat.FistRoundhouseReturn | Atk_K_2 | Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_2.fbx
+Base Layer.Combat.FistBlock | Guard_Idle | Assets/Animations/Player/Combat/Unarmed/Brawler/Guard_Idle.fbx
+Base Layer.Combat.SheatheAxe | Sheathe Axe | Assets/Animations/Player/Equipment/Axe_Sheathe.fbx
+Base Layer.Combat.DrawAxe | Draw Axe | Assets/Animations/Player/Equipment/Axe_Draw.fbx
+Base Layer.Combat.LightHit | Hit_F | Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_F.fbx
+--- ENEMY OVERRIDES ---
+BareFistBrawler replaces Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx | HumanM@CombatIdle01 | Assets/AnimationArchive/Unused/Enemies/HumanM@CombatIdle01.fbx
+BareFistBrawler replaces Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx | HumanM@AttackPunch01_R | Assets/AnimationArchive/Unused/Enemies/HumanM@AttackPunch01_R.fbx
+BareFistBrawler replaces Assets/Animations/Player/Combat/Defense/Axe_Block.fbx | HumanM@CombatDamage01 | Assets/Animations/Enemies/HumanM@CombatDamage01.fbx
+GreatswordBrute replaces Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx | HumanM@CombatIdle2H01 | Assets/Animations/Enemies/HumanM@CombatIdle2H01.fbx
+GreatswordBrute replaces Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx | HumanM@Attack2H01 | Assets/Animations/Enemies/HumanM@Attack2H01.fbx
+GreatswordBrute replaces Assets/Animations/Player/Combat/Defense/Axe_Block.fbx | HumanM@CombatDamage01 | Assets/Animations/Enemies/HumanM@CombatDamage01.fbx
+PolearmSentinel replaces Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx | HumanM@CombatIdlePolearm01 | Assets/Animations/Enemies/HumanM@CombatIdlePolearm01.fbx
+PolearmSentinel replaces Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx | HumanM@AttackPolearm01 | Assets/Animations/Enemies/HumanM@AttackPolearm01.fbx
+PolearmSentinel replaces Assets/Animations/Player/Combat/Defense/Axe_Block.fbx | HumanM@CombatDamage01 | Assets/Animations/Enemies/HumanM@CombatDamage01.fbx
+Swordsman replaces Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx | HumanM@CombatIdle1H01 | Assets/Animations/Enemies/HumanM@CombatIdle1H01.fbx
+Swordsman replaces Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx | HumanM@Attack1H01_R | Assets/Animations/Enemies/HumanM@Attack1H01_R.fbx
+Swordsman replaces Assets/Animations/Player/Combat/Defense/Axe_Block.fbx | HumanM@CombatDamage01 | Assets/Animations/Enemies/HumanM@CombatDamage01.fbx
+WarhammerCrusher replaces Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx | HumanM@CombatIdle2H01 | Assets/Animations/Enemies/HumanM@CombatIdle2H01.fbx
+WarhammerCrusher replaces Assets/Animations/Player/Combat/Light/Axe_Light_01.fbx | HumanM@Attack2H04 | Assets/Animations/Enemies/HumanM@Attack2H04.fbx
+WarhammerCrusher replaces Assets/Animations/Player/Combat/Defense/Axe_Block.fbx | HumanM@CombatDamage01 | Assets/Animations/Enemies/HumanM@CombatDamage01.fbx

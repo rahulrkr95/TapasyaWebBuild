@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2929fb4d5cceb264fa17c58f557cb0bd, type: 3}
+  m_Name: Shastra09
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.TechTree.TechUpgrade
+  id: shastra-09
+  displayName: Retreating Cleave
+  shortDescription: E, then left click during the combo window. Follow a heavy strike
+    with the former backward-light axe attack.
+  description: E, then left click during the combo window. Follow a heavy strike
+    with the former backward-light axe attack.
+  branch: 2
+  tier: 2
+  icon: {fileID: 0}
+  prerequisiteIds:
+  - shastra-08
+  majorStoryMilestone: 0
+  branchFinale: 0
+  descriptionProvisional: 0

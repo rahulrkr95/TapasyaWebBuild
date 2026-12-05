@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afd0b33617d74bf9976074b4cb6cf7f9, type: 3}
+  m_Name: UnarmedStyle
+  m_EditorClassIdentifier: 
+  unarmed: 1
+  lightCombo:
+  - {fileID: 11400000, guid: c12b173b11645bd4d90eac95c94f3cb5, type: 2}
+  - {fileID: 11400000, guid: 54c91e06f368e9649af13b13bf14b566, type: 2}
+  - {fileID: 11400000, guid: 7d87e30c95322ad4689bb23565d38114, type: 2}
+  groundChainFinisher: {fileID: 11400000, guid: f2cbde22c73407c4099584efd2e91950, type: 2}
+  airLightCombo:
+  - {fileID: 11400000, guid: 516676febd9d4aebbd81c8d76b32f620, type: 2}
+  - {fileID: 11400000, guid: c47235f1109749eaab5011d344d21db2, type: 2}
+  - {fileID: 11400000, guid: 227f5fa91503483987c4a9864dd4a1a1, type: 2}
+  airHeavy: {fileID: 0}
+  chargedLauncher: {fileID: 11400000, guid: 9be0e9083110486e8d8e06973b07bc04, type: 2}
+  evade: {fileID: 11400000, guid: 8584892c59d14cb5b6757400252ec06e, type: 2}
+  heavy: {fileID: 11400000, guid: ff959d974256d2e4698010415c4e2601, type: 2}
+  counter: {fileID: 11400000, guid: 469c16bdb9a5b0a4eb891990b8f704b9, type: 2}
+  counterAlternative: {fileID: 0}
+  attackCombos: []
+  lungeReach: 0.6
+  blockState: Base Layer.Combat.FistBlock

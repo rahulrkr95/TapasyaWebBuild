@@ -1,0 +1,87 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="MainMenu.uss" />
+    <ui:Style src="ChapterCards.uss" />
+    <ui:VisualElement name="menuScreen" class="menu-screen">
+        <ui:VisualElement class="artwork" picking-mode="Ignore" />
+        <ui:VisualElement class="shade" picking-mode="Ignore" />
+        <ui:VisualElement class="screen-frame" picking-mode="Ignore" />
+        <ui:VisualElement class="menu-content">
+            <ui:VisualElement class="brand">
+                <ui:Label text="T H E   P A T H   O F   T H E   W A R R I O R   S A G E" class="eyebrow" />
+                <ui:Label text="Tapasya" class="title" />
+                <ui:Label text="P A R A S H U   W A R R I O R" class="game-subtitle" />
+                <ui:VisualElement class="title-rule" />
+                <ui:Label text="Before the legend, there was devotion." class="subtitle" />
+            </ui:VisualElement>
+            <ui:VisualElement name="homeContent">
+            <ui:VisualElement class="section-heading" picking-mode="Ignore">
+                <ui:Label text="C H O O S E   Y O U R   P A T H" class="section-label" />
+                <ui:VisualElement class="section-rule" />
+                <ui:Label text="01 / 02" class="section-index" />
+            </ui:VisualElement>
+            <ui:Button name="storyButton" class="mode story">
+                <ui:Label text="01" class="mode-number" picking-mode="Ignore" />
+                <ui:VisualElement class="mode-copy" picking-mode="Ignore">
+                    <ui:Label text="S T O R Y" class="chapter-state" picking-mode="Ignore" />
+                    <ui:Label text="Begin the journey" class="mode-title" picking-mode="Ignore" />
+                    <ui:Label text="Enter the world of Parashurama." class="mode-description" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label text="→" class="mode-arrow" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="endlessButton" class="mode endless">
+                <ui:Label text="02" class="mode-number" picking-mode="Ignore" />
+                <ui:VisualElement class="mode-copy" picking-mode="Ignore">
+                    <ui:Label text="A R E N A" class="chapter-state" picking-mode="Ignore" />
+                    <ui:Label text="Enter the arena" class="mode-title" picking-mode="Ignore" />
+                    <ui:Label text="Master your weapons. Face the endless." class="mode-description" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label text="→" class="mode-arrow" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="techTreeButton" class="tech-tree-entry skills-entry" tooltip="Open Skills">
+                <ui:VisualElement class="utility-icon lotus-icon" picking-mode="Ignore" />
+                <ui:Label text="S K I L L S" picking-mode="Ignore" />
+            </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="chapterPanel" class="chapter-panel hidden">
+                <ui:VisualElement class="chapter-kicker">
+                    <ui:Label text="S T O R Y   M O D E" class="chapter-eyebrow" />
+                    <ui:VisualElement class="chapter-rule" />
+                </ui:VisualElement>
+                <ui:Label text="The journey of Parshuram" class="chapter-heading" />
+                <ui:Label text="Choose a chapter. Begin your path." class="chapter-intro" />
+                <ui:VisualElement name="chapterList" class="chapter-list">
+                    <ui:Button name="chapterOneButton" class="chapter-card chapter-available" tooltip="Begin Chapter 1: Jamadagni's Ashram">
+                        <ui:VisualElement class="chapter-art ashram-art" picking-mode="Ignore">
+                            <ui:Label text="AVAILABLE" class="chapter-badge" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="chapter-copy" picking-mode="Ignore">
+                            <ui:Label text="CHAPTER 01" class="chapter-number" picking-mode="Ignore" />
+                            <ui:Label text="Jamadagni's Ashram" class="chapter-title" picking-mode="Ignore" />
+                            <ui:Label text="Explore the ashram and begin your training." class="chapter-description" picking-mode="Ignore" />
+                            <ui:Label text="Begin chapter   →" class="chapter-action" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                    <ui:Button name="chapterTwoButton" enabled="false" class="chapter-card chapter-locked" tooltip="Complete Chapter 01 to unlock">
+                        <ui:VisualElement class="chapter-art tapasya-art" picking-mode="Ignore" />
+                        <ui:VisualElement class="chapter-copy" picking-mode="Ignore">
+                            <ui:Label text="CHAPTER 02" class="chapter-number" picking-mode="Ignore" />
+                            <ui:Label text="Akhand Tapasya" class="chapter-title" picking-mode="Ignore" />
+                            <ui:Label text="Devotion reaches its summit." class="chapter-description" picking-mode="Ignore" />
+                            <ui:Label text="LOCKED  /  Complete Chapter 01 to unlock" class="chapter-unlock" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:Button name="chaptersBackButton" text="←   Back to home" class="chapters-back" />
+            </ui:VisualElement>
+            <ui:Label name="statusLabel" class="status" />
+        </ui:VisualElement>
+        <ui:Button name="settingsButton" class="tech-tree-entry settings-entry" tooltip="Open Settings">
+            <ui:VisualElement class="utility-icon settings-icon" picking-mode="Ignore" />
+            <ui:Label text="S E T T I N G S" picking-mode="Ignore" />
+        </ui:Button>
+        <ui:VisualElement class="footer" picking-mode="Ignore">
+            <ui:Label text="PARASHURAMA&#10;THE ETERNAL WARRIOR" class="art-caption" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
+

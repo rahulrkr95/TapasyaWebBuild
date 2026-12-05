@@ -1,0 +1,184 @@
+Assets/Tapasya/Animations/Combat/Counter/Counter_AxeJab.fbx	Assets/Animations/Player/Combat/Axe/Counter/Counter_AxeJab.fbx	9920ad8fe03992642ab531b3b8160b6b
+Assets/Tapasya/Animations/Combat/Counter/Counter_Kick.fbx	Assets/Animations/Player/Combat/Unarmed/Counter/Counter_Kick.fbx	f2a33fb93a7a23f4c9402f663248dae2
+Assets/Tapasya/Animations/Combat/Defense/Axe_Block.fbx	Assets/Animations/Player/Combat/Axe/Defense/Axe_Block.fbx	a7a0cb6f8f188064ab85ddc0b3c2366c
+Assets/Tapasya/Animations/Combat/Dodge/Dodge_Roll.fbx	Assets/AnimationArchive/Unused/Player/Combat/Dodge/Dodge_Roll.fbx	cd53355e3268020409660508ae7f8f95
+Assets/Tapasya/Animations/Combat/Heavy/Axe_Heavy.fbx	Assets/Animations/Player/Combat/Legacy/Heavy Melee.fbx	322b76a4fad3a464d894cffa61348923
+Assets/Tapasya/Animations/Combat/Heavy/Slash_Advance.fbx	Assets/Animations/Player/Combat/Axe/Heavy Melee - Front.fbx	dd756920b997775478fcdee457c847e4
+Assets/Tapasya/Animations/Combat/Light/Axe_Light_01.fbx	Assets/Animations/Player/Combat/Axe/Light Melle.fbx	40d6fe8d0a39fdd4087af2430fc2aa9b
+Assets/Tapasya/Animations/Combat/Light/Axe_Light_02.fbx	Assets/Animations/Player/Combat/Axe/Light Melle.fbx	40d6fe8d0a39fdd4087af2430fc2aa9b
+Assets/Tapasya/Animations/Combat/Light/Axe_Light_03.fbx	Assets/Animations/Player/Combat/Axe/Light Melle.fbx	40d6fe8d0a39fdd4087af2430fc2aa9b
+Assets/Tapasya/Animations/Combat/Unarmed/Counter/ShoulderThrow_Attacker.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Counter/ShoulderThrow_Attacker.fbx	45cac0f10d7a23a4bb393684160cd6b3
+Assets/Tapasya/Animations/Combat/Unarmed/Counter/ShoulderThrow_Victim.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Counter/ShoulderThrow_Victim.fbx	e178f73d42998c441adc01a4494450a3
+Assets/Tapasya/Animations/Combat/Unarmed/Heavy/RoundhouseKick.fbx	Assets/Animations/Player/Combat/Unarmed/Heavy/RoundhouseKick.fbx	76f0870929eab194993d96d07e27d690
+Assets/Tapasya/Animations/Combat/Unarmed/Light/Hook.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Light/Hook.fbx	dbba29cfd503796488fe56771a471263
+Assets/Tapasya/Animations/Combat/Unarmed/Light/KneeStrike.fbx	Assets/Animations/Player/Combat/Unarmed/Light/KneeStrike.fbx	5df5141cef1d6a54fbb83382f75353cd
+Assets/Tapasya/Animations/Combat/Unarmed/Unused/GettingThrown.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Unused/GettingThrown.fbx	bd0e3af68dfd0134aae4ed62ee6f4717
+Assets/Tapasya/Animations/Combat/Unarmed/Unused/JumpAttack.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Unused/JumpAttack.fbx	e65ff96c497e44d45aeb461abba46aad
+Assets/Tapasya/Animations/Equipment/Axe_Draw.fbx	Assets/Animations/Player/Equipment/Axe_Draw.fbx	664f2891a57f70342ada5b95b9212dd0
+Assets/Tapasya/Animations/Equipment/Axe_Sheathe.fbx	Assets/Animations/Player/Equipment/Axe_Sheathe.fbx	59a80731a9dac3a4a976adcc1700e05c
+Assets/Tapasya/Animations/Locomotion/Strafe_Left.fbx	Assets/Animations/Player/Locomotion/Strafe_Left.fbx	c741baee8e36e99468b66690a75f0b91
+Assets/Tapasya/Animations/Locomotion/Strafe_Right.fbx	Assets/Animations/Player/Locomotion/Strafe_Right.fbx	3cf345a2a5ec0e84cb90c4c906eb675c
+Assets/Tapasya/Animations/Locomotion/Unarmed_Idle.fbx	Assets/AnimationArchive/Unused/Locomotion/Unarmed_Idle.fbx	4d01f63097b4089469a17fd3243dc759
+Assets/Tapasya/Animations/Locomotion/Walk_Backward.fbx	Assets/Animations/Player/Locomotion/Walk_Backward.fbx	f672ac212f8432b45bcb39347c4123e7
+Assets/Tapasya/Animations/ShastraCombat.controller	Assets/Animations/Player/ShastraCombat.controller	f1130cfbe76e79a4d9729145e7579684
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Stand--Idle.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx	12e52e465ed793a4d801955e9f964a82
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Locomotion--Walk_N.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx	8269a9f8cf495034c817722ac21f309f
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Locomotion--Run_N.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx	16114d403eabb53438de032c6f0d1deb
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Jump--InAir.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Jump--InAir.anim.fbx	063aa479676c4084ebf187660ca0a7b8
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Jump--Jump.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx	98f277b0c8055e143b2fcf058d3c27dc
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Locomotion--Walk_N_Land.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N_Land.anim.fbx	325a26d62b61fa94cb3c97c435efebc5
+Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Locomotion--Run_N_Land.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N_Land.anim.fbx	3c033631149b9c541bcf155cd94cccba
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/HumanM@CombatDeath01.fbx	Assets/Animations/Enemies/HumanM@CombatDeath01.fbx	3efbd3b8cb129e64598937492de2b27d
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/HumanM@CombatDamage02.fbx	Assets/Animations/Enemies/HumanM@CombatDamage02.fbx	97122988e12a9754e841333bdbbe644b
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/HumanM@CombatIdle01.fbx	Assets/Animations/Enemies/HumanM@CombatIdle01.fbx	f136ef28d67ab0f4f8e00c33ed181abb
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/Unarmed/HumanM@AttackPunch01_R.fbx	Assets/Animations/Enemies/HumanM@AttackPunch01_R.fbx	dddab171c4921bd4aa92cfec58cc6a53
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/HumanM@CombatDamage01.fbx	Assets/Animations/Enemies/HumanM@CombatDamage01.fbx	e191b1e6013333f4f8fcf7db4018a4d2
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/2H/HumanM@CombatIdle2H01.fbx	Assets/Animations/Enemies/HumanM@CombatIdle2H01.fbx	ce335e3672a166b4294bc9de4004a190
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H01.fbx	Assets/Animations/Enemies/HumanM@Attack2H01.fbx	a3b2bd75dc433e742844e9c7e0ecb01e
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/Polearm/HumanM@CombatIdlePolearm01.fbx	Assets/Animations/Enemies/HumanM@CombatIdlePolearm01.fbx	ba910604ba8bc7941bbd1905f1dcc09e
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/Polearm/HumanM@AttackPolearm01.fbx	Assets/Animations/Enemies/HumanM@AttackPolearm01.fbx	04d7996e4b80c684a97630c930541aff
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/1H/HumanM@CombatIdle1H01.fbx	Assets/Animations/Enemies/HumanM@CombatIdle1H01.fbx	d4532f1415d75034a8a42ade4be07f5c
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/1H/HumanM@Attack1H01_R.fbx	Assets/Animations/Enemies/HumanM@Attack1H01_R.fbx	ef751e951ed91ed4fbc94d82726c9eed
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H04.fbx	Assets/Animations/Enemies/HumanM@Attack2H04.fbx	a4c3612a3929d1242a7101211f988b85
+Assets/DoubleL/FBX Unity/Hit/InPlace/Hit_B_5_InPlace.fbx	Assets/Animations/RPG/DoubleL/FBX Unity/Hit/InPlace/Hit_B_5_InPlace.fbx	542aee31f3000ee4095be9a612acd2a3
+Assets/Brawler Animations Sample/Animations/Atk_P_1.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_1.fbx	d98044a64183bda4990be8eceb00a482
+Assets/Brawler Animations Sample/Animations/Atk_P_2.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_2.fbx	cac4c62d88caec6468453ff6cb391714
+Assets/Brawler Animations Sample/Animations/Atk_K_1.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_1.fbx	b3146b291aa8c8b43a9c3c6181528153
+Assets/Brawler Animations Sample/Animations/Atk_K_2.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_2.fbx	4b352fceee75e0d45bd29547f498f9af
+Assets/Brawler Animations Sample/Animations/Guard_Idle.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Guard_Idle.fbx	1e43a383ea886d746913b8b5e8ac27a7
+Assets/Brawler Animations Sample/Animations/Fight_Idle.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Fight_Idle.fbx	ddc7a3e7c6862d64e8471585171a31ff
+Assets/Brawler Animations Sample/Animations/Hit_F.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_F.fbx	f98160ecdb704034aaaa385899dbe695
+Assets/Brawler Animations Sample/Animations/Hit_B.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_B.fbx	34bca8af4450bc4448045f98d2cf3c70
+Assets/Brawler Animations Sample/Animations/Walk_F.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_F.fbx	1b87ee2c1bbaa60428cf24b7a0cf4c49
+Assets/Brawler Animations Sample/Animations/Walk_B.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_B.fbx	44ed449b5b56ed446a67e63f2b348c08
+Assets/DoubleL	Assets/Animations/RPG/DoubleL	942163c9cb2aba44c85fbaee1d11f853
+Assets/Animations/Combat/Reactions/Hit_B_5_InPlace.fbx	Assets/Animations/RPG/DoubleL/FBX Unity/Hit/InPlace/Hit_B_5_InPlace.fbx	542aee31f3000ee4095be9a612acd2a3
+Assets/Animations/Enemies/HumanM@AttackPunch01_R.fbx	Assets/Animations/Enemies/HumanM@AttackPunch01_R.fbx	dddab171c4921bd4aa92cfec58cc6a53
+Assets/Animations/Enemies/HumanM@CombatDamage02.fbx	Assets/Animations/Enemies/HumanM@CombatDamage02.fbx	97122988e12a9754e841333bdbbe644b
+Assets/Animations/Enemies/HumanM@CombatIdle01.fbx	Assets/Animations/Enemies/HumanM@CombatIdle01.fbx	f136ef28d67ab0f4f8e00c33ed181abb
+Assets/Animations/Locomotion/Unarmed_Idle.fbx	Assets/AnimationArchive/Unused/Locomotion/Unarmed_Idle.fbx	4d01f63097b4089469a17fd3243dc759
+Assets/Animations/Combat/Unarmed/Counter/ShoulderThrow_Attacker.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Counter/ShoulderThrow_Attacker.fbx	45cac0f10d7a23a4bb393684160cd6b3
+Assets/Animations/Combat/Unarmed/Counter/ShoulderThrow_Victim.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Counter/ShoulderThrow_Victim.fbx	e178f73d42998c441adc01a4494450a3
+Assets/Animations/Combat/Unarmed/Heavy/RoundhouseKick.fbx	Assets/Animations/Player/Combat/Unarmed/Heavy/RoundhouseKick.fbx	76f0870929eab194993d96d07e27d690
+Assets/Animations/Combat/Unarmed/Light/Hook.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Light/Hook.fbx	dbba29cfd503796488fe56771a471263
+Assets/Animations/Combat/Unarmed/Light/KneeStrike.fbx	Assets/Animations/Player/Combat/Unarmed/Light/KneeStrike.fbx	5df5141cef1d6a54fbb83382f75353cd
+Assets/Animations/Combat/Unarmed/Unused/GettingThrown.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Unused/GettingThrown.fbx	bd0e3af68dfd0134aae4ed62ee6f4717
+Assets/Animations/Combat/Unarmed/Unused/JumpAttack.fbx	Assets/AnimationArchive/Unused/Combat/Unarmed/Unused/JumpAttack.fbx	e65ff96c497e44d45aeb461abba46aad
+Assets/AnimationArchive/Unused/Enemies/HumanM@AttackPunch01_R.fbx	Assets/Animations/Enemies/HumanM@AttackPunch01_R.fbx	dddab171c4921bd4aa92cfec58cc6a53
+Assets/AnimationArchive/Unused/Enemies/HumanM@CombatIdle01.fbx	Assets/Animations/Enemies/HumanM@CombatIdle01.fbx	f136ef28d67ab0f4f8e00c33ed181abb
+Assets/AnimationArchive/Armature@Standing Disarm Underarm.fbx	Assets/Animations/Player/Equipment/Armature@Standing Disarm Underarm.fbx	f63705e2d63bc104eb21cba2da62f550
+Assets/AnimationArchive/Armature@Unarmed Equip Underarm.fbx	Assets/Animations/Player/Equipment/Armature@Unarmed Equip Underarm.fbx	4999edfc0658c8346bb530f41e822471
+Assets/AnimationArchive/Armature@Throw Object.fbx	Assets/AnimationArchive/Unused/Player/Interaction/Armature@Throw Object.fbx	035009635b649d64481b374d4c5d2e41
+Assets/Animations/Combat/Axe/Light Melle.fbx	Assets/Animations/Player/Combat/Axe/Light Melle.fbx	40d6fe8d0a39fdd4087af2430fc2aa9b
+Assets/Animations/Combat/Axe/Heavy Melee - Right.fbx	Assets/Animations/Player/Combat/Axe/Heavy Melee - Right.fbx	402e31a12dd826b44a0e09a454b883e5
+Assets/Animations/Combat/Axe/Light Melee - Left.fbx	Assets/Animations/Player/Combat/Axe/Light Melee - Left.fbx	d08489a21e3ca0748b519fe6133e8284
+Assets/Animations/Combat/Axe/Armed Base Heavy.fbx	Assets/Animations/Player/Combat/Axe/Armed Base Heavy.fbx	e0a95895a9cadf24c9c67e7258838b3f
+Assets/Animations/Combat/Retargeted/Guard_Idle.anim	Assets/Animations/Player/Combat/Unarmed/Defense/Guard_Idle.anim	f0692c155f4d3ea4ea22aba073a2105a
+Assets/Animations/Combat/Retargeted/Atk_K_1.anim	Assets/Animations/Player/Combat/Unarmed/Heavy/Atk_K_1.anim	b1ac1aedfeb84b840a32984df888a6e7
+Assets/Animations/Combat/Archery/Armature@Standing Aim Shoot.fbx	Assets/Animations/Player/Combat/Archery/Armature@Standing Aim Shoot.fbx	d18d4e04200419a4582d2fd2c65cdfa6
+Assets/Animations/Combat/Legacy/Heavy Melee.fbx	Assets/Animations/Player/Combat/Legacy/Heavy Melee.fbx	322b76a4fad3a464d894cffa61348923
+Assets/Animations/Combat/Axe/Light Melle - Forward.fbx	Assets/Animations/Player/Combat/Axe/Light Melle - Forward.fbx	c23fe2b1e5734634cbf6d930c95c972d
+Assets/Animations/Combat/Counter/Counter_Kick.fbx	Assets/Animations/Player/Combat/Unarmed/Counter/Counter_Kick.fbx	f2a33fb93a7a23f4c9402f663248dae2
+Assets/Animations/Combat/Retargeted/Atk_P_1.anim	Assets/Animations/Player/Combat/Unarmed/Light/Atk_P_1.anim	130cb1a993bbd2449b7987690617bf2f
+Assets/Animations/Combat/Retargeted/Hit_F.anim	Assets/Animations/Player/Combat/Reactions/Hit_F.anim	63e6e697c55406c49a5fa4afef26348a
+Assets/Animations/Combat/Axe/Heavy Melee - Back.fbx	Assets/Animations/Player/Combat/Axe/Heavy Melee - Back.fbx	955db86ef2e3af1458f5b4ad4eed900d
+Assets/Animations/Combat/Counter/ArmedCounter.fbx	Assets/Animations/Player/Combat/Counter/ArmedCounter.fbx	767887f35c05ae34092af95a0d16fe4d
+Assets/Animations/Combat/Defense/Axe_Block.fbx	Assets/Animations/Player/Combat/Axe/Defense/Axe_Block.fbx	a7a0cb6f8f188064ab85ddc0b3c2366c
+Assets/Animations/Combat/Axe/Light Melee - Right.fbx	Assets/Animations/Player/Combat/Axe/Light Melee - Right.fbx	08d1c8cc56117e44585b3db0fac8b346
+Assets/Animations/Combat/Counter/Counter_AxeJab.fbx	Assets/Animations/Player/Combat/Axe/Counter/Counter_AxeJab.fbx	9920ad8fe03992642ab531b3b8160b6b
+Assets/Animations/Combat/Axe/AxeHeavyForward_InPlace.anim	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Heavy_Forward_InPlace.anim	99371576f84e61a4f92049429b2c4380
+Assets/Animations/Combat/Retargeted/Atk_K_2.anim	Assets/Animations/Player/Combat/Unarmed/Heavy/Atk_K_2.anim	aad2a465e467f084b99537b93f5a5d4d
+Assets/Animations/Combat/Axe/MountainBreaker_MotorMotion.anim	Assets/Animations/Player/Combat/Axe/MountainBreaker_MotorMotion.anim	dc3d6d4638f0a1241876577564cd5134
+Assets/Animations/Combat/Dodge/Dodge_Roll.fbx	Assets/AnimationArchive/Unused/Player/Combat/Dodge/Dodge_Roll.fbx	cd53355e3268020409660508ae7f8f95
+Assets/Animations/Combat/Axe/Heavy Melee - Left.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Heavy_Left.fbx	cd5d162f879576646be7a10e0ada7acf
+Assets/Animations/Combat/Axe/Heavy Melee - Front.fbx	Assets/Animations/Player/Combat/Axe/Heavy Melee - Front.fbx	dd756920b997775478fcdee457c847e4
+Assets/Animations/Combat/Retargeted/HumanM@CombatDeath01.anim	Assets/Animations/Player/Combat/Reactions/HumanM@CombatDeath01.anim	0ee7999e78f0e124190c7f798ef275c0
+Assets/Animations/Combat/Retargeted/Hit_B.anim	Assets/Animations/Player/Combat/Reactions/Hit_B.anim	0e0967a803bd0f444bae7410093b0a77
+Assets/Animations/Combat/Archery/Armature@Standing Draw Arrow.fbx	Assets/Animations/Player/Combat/Archery/Armature@Standing Draw Arrow.fbx	8e4d19f6988fa7f43a79370fd468cb53
+Assets/Animations/Combat/Axe/Light Melee - Back.fbx	Assets/Animations/Player/Combat/Axe/Light Melee - Back.fbx	bebd306781c95774abe558d3dfa5db98
+Assets/Animations/Combat/Retargeted/Atk_P_2.anim	Assets/Animations/Player/Combat/Unarmed/Light/Atk_P_2.anim	de19c3c49970ac34c87c117969ff1bc1
+Assets/Animations/Brawler/Atk_K_1.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_1.fbx	b3146b291aa8c8b43a9c3c6181528153
+Assets/Animations/Brawler/Hit_B.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_B.fbx	34bca8af4450bc4448045f98d2cf3c70
+Assets/Animations/Brawler/Walk_B.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_B.fbx	44ed449b5b56ed446a67e63f2b348c08
+Assets/Animations/Brawler/Atk_P_1.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_1.fbx	d98044a64183bda4990be8eceb00a482
+Assets/Animations/Brawler/Hit_F.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Hit_F.fbx	f98160ecdb704034aaaa385899dbe695
+Assets/Animations/Brawler/Atk_P_2.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_P_2.fbx	cac4c62d88caec6468453ff6cb391714
+Assets/Animations/Brawler/Walk_F.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Walk_F.fbx	1b87ee2c1bbaa60428cf24b7a0cf4c49
+Assets/Animations/Brawler/Atk_K_2.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Atk_K_2.fbx	4b352fceee75e0d45bd29547f498f9af
+Assets/Animations/Brawler/Fight_Idle.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Fight_Idle.fbx	ddc7a3e7c6862d64e8471585171a31ff
+Assets/Animations/Brawler/Guard_Idle.fbx	Assets/Animations/Player/Combat/Unarmed/Brawler/Guard_Idle.fbx	1e43a383ea886d746913b8b5e8ac27a7
+Assets/Animations/Equipment/Standing Disarm Underarm.fbx	Assets/Animations/Player/Equipment/Standing Disarm Underarm.fbx	d008578948480c84bb5b148ec6049471
+Assets/Animations/Equipment/Axe_Draw.fbx	Assets/Animations/Player/Equipment/Axe_Draw.fbx	664f2891a57f70342ada5b95b9212dd0
+Assets/Animations/Equipment/Armature@Standing Disarm Underarm.fbx	Assets/Animations/Player/Equipment/Armature@Standing Disarm Underarm.fbx	f63705e2d63bc104eb21cba2da62f550
+Assets/Animations/Equipment/Armature@Unarmed Equip Underarm.fbx	Assets/Animations/Player/Equipment/Armature@Unarmed Equip Underarm.fbx	4999edfc0658c8346bb530f41e822471
+Assets/Animations/Equipment/Axe_Sheathe.fbx	Assets/Animations/Player/Equipment/Axe_Sheathe.fbx	59a80731a9dac3a4a976adcc1700e05c
+Assets/Animations/Equipment/Standing Equip Bow.fbx	Assets/Animations/Player/Equipment/Standing Equip Bow.fbx	995edc2cc119ee945900ff4e0a57606e
+Assets/Animations/Equipment/Standing Disarm Bow.fbx	Assets/Animations/Player/Equipment/Standing Disarm Bow.fbx	6a40220c296718c46bf6ed130d69f6a6
+Assets/Animations/Equipment/Unarmed Equip Underarm.fbx	Assets/Animations/Player/Equipment/Unarmed Equip Underarm.fbx	7a4bacda5c8cf0f439a2de1afc40e8f9
+Assets/Animations/Interaction/Armature@Throw Object.fbx	Assets/AnimationArchive/Unused/Player/Interaction/Armature@Throw Object.fbx	035009635b649d64481b374d4c5d2e41
+Assets/Animations/Locomotion/StarterAssets/Stand--Idle.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx	12e52e465ed793a4d801955e9f964a82
+Assets/Animations/Locomotion/StarterAssets/Locomotion--Walk_N_Land.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N_Land.anim.fbx	325a26d62b61fa94cb3c97c435efebc5
+Assets/Animations/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx	8269a9f8cf495034c817722ac21f309f
+Assets/Animations/Locomotion/StarterAssets/Jump--InAir.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Jump--InAir.anim.fbx	063aa479676c4084ebf187660ca0a7b8
+Assets/Animations/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx	16114d403eabb53438de032c6f0d1deb
+Assets/Animations/Locomotion/Walk_Backward.fbx	Assets/Animations/Player/Locomotion/Walk_Backward.fbx	f672ac212f8432b45bcb39347c4123e7
+Assets/Animations/Locomotion/Strafe_Left.fbx	Assets/Animations/Player/Locomotion/Strafe_Left.fbx	c741baee8e36e99468b66690a75f0b91
+Assets/Animations/Locomotion/StarterAssets/Jump--Jump.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx	98f277b0c8055e143b2fcf058d3c27dc
+Assets/Animations/Locomotion/StarterAssets/Locomotion--Run_N_Land.anim.fbx	Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N_Land.anim.fbx	3c033631149b9c541bcf155cd94cccba
+Assets/Animations/Locomotion/Strafe_Right.fbx	Assets/Animations/Player/Locomotion/Strafe_Right.fbx	3cf345a2a5ec0e84cb90c4c906eb675c
+Assets/Animations/RPG/DoubleL/FBX Unity/One Hand Up/Attack_A/InPlace/1Hand_Up_Attack_A_1_InPlace.fbx	Assets/Animations/Player/Combat/Axe/Light/1Hand_Up_Attack_A_1_InPlace.fbx	be4606ee5d454f446b1c3fd6a27e75b5
+Assets/Animations/RPG/DoubleL/FBX Unity/One Hand Up/Attack_A/InPlace/1Hand_Up_Attack_A_2_InPlace.fbx	Assets/Animations/Player/Combat/Axe/Light/1Hand_Up_Attack_A_2_InPlace.fbx	4f498dbb49170ba40ae31c97f607f403
+Assets/Animations/RPG/DoubleL/FBX Unity/One Hand Up/Attack_A/InPlace/1Hand_Up_Attack_A_3_InPlace.fbx	Assets/Animations/Player/Combat/Axe/Light/1Hand_Up_Attack_A_3_InPlace.fbx	7214e71ba135aa7428378b5ee5eea8d9
+Assets/Animations/RPG/DoubleL/FBX Unity/One Hand Up/Attack_B/InPlace/1Hand_Up_Attack_B_2_InPlace.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Light_Backward.fbx	198601327e5c05d43975fcd875a0d9c7
+Assets/Animations/RPG/DoubleL/FBX Unity/One Hand Up/Attack_B/InPlace/1Hand_Up_Attack_B_3_InPlace.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Light_Forward.fbx	ac296747f46c9c14c9214a0d6099d6d4
+Assets/Animations/RPG/DoubleL/FBX Unity/Bow/Attack B/Bow_Attack_B_1_All.fbx	Assets/Animations/Player/Combat/Archery/Bow_Attack_B_1_All.fbx	c6204aee13b1bc845ad8859efad28955
+Assets/Animal pack deluxe/Animations/Bear_Attack.fbx	Assets/Animations/Enemies/Animals/Bear/Bear_Attack.fbx	f0de5c62a6c14df4c946f81e4cee9a01
+Assets/Animal pack deluxe/Animations/Bear_Idle.fbx	Assets/Animations/Enemies/Animals/Bear/Bear_Idle.fbx	6e8b43f1abfce6244b220c67fb6408a6
+Assets/Animal pack deluxe/Animations/Bear_Run.fbx	Assets/Animations/Enemies/Animals/Bear/Bear_Run.fbx	265af7dca6c1b8d478631c25b16ad537
+Assets/Animal pack deluxe/Animations/Cattle_Attack.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Attack.fbx	a9d3cbca4161fdc4bbcc3be48c5d870a
+Assets/Animal pack deluxe/Animations/Cattle_Die.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Die.fbx	3dd14734353696d47ba157dfee4223fe
+Assets/Animal pack deluxe/Animations/Cattle_Eat.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Eat.fbx	d9dcf86803c242a469d2e84a7a600bcc
+Assets/Animal pack deluxe/Animations/Cattle_Idle.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Idle.fbx	1e1579625603d2c4bbc86e885ac28467
+Assets/Animal pack deluxe/Animations/Cattle_Run.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Run.fbx	f874384e491eab5419d78947b917bfa8
+Assets/Animal pack deluxe/Animations/Cattle_Walk.fbx	Assets/Animations/Enemies/Animals/Cattle/Cattle_Walk.fbx	07d6798e00f1a7c4fb7a61aa0439ab37
+Assets/Animal pack deluxe/Animations/WildBoar_Attack.fbx	Assets/Animations/Enemies/Animals/WildBoar/WildBoar_Attack.fbx	9a4879401d8fe2b4399e3076dbfaa28c
+Assets/Animal pack deluxe/Animations/WildBoar_Idle.fbx	Assets/Animations/Enemies/Animals/WildBoar/WildBoar_Idle.fbx	74fcbf8002741954abdfbc638fdedc88
+Assets/Animal pack deluxe/Animations/WildBoar_Run.fbx	Assets/Animations/Enemies/Animals/WildBoar/WildBoar_Run.fbx	3050e31e98b7f244a840c73174798b0f
+Assets/AnimationArchive/Unused/Combat/Unarmed/Heavy/RoundhouseKick.fbx	Assets/Animations/Player/Combat/Unarmed/Heavy/RoundhouseKick.fbx	76f0870929eab194993d96d07e27d690
+Assets/AnimationArchive/Unused/Combat/Unarmed/Light/KneeStrike.fbx	Assets/Animations/Player/Combat/Unarmed/Light/KneeStrike.fbx	5df5141cef1d6a54fbb83382f75353cd
+Assets/Animations/Player/Combat/Counter/Axe_Counter_Forward.fbx	Assets/Animations/Player/Combat/Axe/Counter/Axe_Counter_Forward.fbx	c23fe2b1e5734634cbf6d930c95c972d
+Assets/Animations/Player/Combat/Counter/Axe_Counter_RisingCleave.fbx	Assets/Animations/Player/Combat/Axe/Combo/Axe_Combo_RisingCleave.fbx	767887f35c05ae34092af95a0d16fe4d
+Assets/Animations/Player/Combat/Counter/Counter_AxeJab.fbx	Assets/Animations/Player/Combat/Axe/Counter/Counter_AxeJab.fbx	9920ad8fe03992642ab531b3b8160b6b
+Assets/Animations/Player/Combat/Counter/Counter_Kick.fbx	Assets/Animations/Player/Combat/Unarmed/Counter/Counter_Kick.fbx	f2a33fb93a7a23f4c9402f663248dae2
+Assets/Animations/Player/Combat/Defense/Axe_Block.fbx	Assets/Animations/Player/Combat/Axe/Defense/Axe_Block.fbx	a7a0cb6f8f188064ab85ddc0b3c2366c
+Assets/Animations/Player/Combat/Retargeted/Atk_K_1.anim	Assets/Animations/Player/Combat/Unarmed/Heavy/Atk_K_1.anim	b1ac1aedfeb84b840a32984df888a6e7
+Assets/Animations/Player/Combat/Retargeted/Atk_K_2.anim	Assets/Animations/Player/Combat/Unarmed/Heavy/Atk_K_2.anim	aad2a465e467f084b99537b93f5a5d4d
+Assets/Animations/Player/Combat/Retargeted/Atk_P_1.anim	Assets/Animations/Player/Combat/Unarmed/Light/Atk_P_1.anim	130cb1a993bbd2449b7987690617bf2f
+Assets/Animations/Player/Combat/Retargeted/Atk_P_2.anim	Assets/Animations/Player/Combat/Unarmed/Light/Atk_P_2.anim	de19c3c49970ac34c87c117969ff1bc1
+Assets/Animations/Player/Combat/Retargeted/Guard_Idle.anim	Assets/Animations/Player/Combat/Unarmed/Defense/Guard_Idle.anim	f0692c155f4d3ea4ea22aba073a2105a
+Assets/Animations/Player/Combat/Retargeted/Hit_B.anim	Assets/Animations/Player/Combat/Reactions/Hit_B.anim	0e0967a803bd0f444bae7410093b0a77
+Assets/Animations/Player/Combat/Retargeted/Hit_F.anim	Assets/Animations/Player/Combat/Reactions/Hit_F.anim	63e6e697c55406c49a5fa4afef26348a
+Assets/Animations/Player/Combat/Retargeted/HumanM@CombatDeath01.anim	Assets/Animations/Player/Combat/Reactions/HumanM@CombatDeath01.anim	0ee7999e78f0e124190c7f798ef275c0
+Assets/Kevin Iglesias/Human Animations/Animations/Female/Idles/HumanF@Idle01.fbx	Assets/Animations/NPC/Female/Idles/HumanF@Idle01.fbx	0f69fd4f4ad106447896fb775199ed37
+Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/HumanF@Walk01_Forward.fbx	Assets/Animations/NPC/Female/Movement/Walk/HumanF@Walk01_Forward.fbx	2d87094962c8b48478651fa8fe1f7a5a
+Assets/Kevin Iglesias/Human Animations/Animations/Female/Social/Conversation/HumanF@Talk01.fbx	Assets/Animations/NPC/Female/Social/Conversation/HumanF@Talk01.fbx	ef7fc1c2505f93948addc245824a58b1
+Assets/Kevin Iglesias/Human Animations/Animations/Female/Work/Gathering/HumanF@Gathering01.fbx	Assets/Animations/NPC/Female/Work/Gathering/HumanF@Gathering01.fbx	f09eaec882904a44b84523a123d8f503
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/1H/HumanM@Attack1H02_R.fbx	Assets/Animations/Enemies/Humanoid/Male/Combat/1H/HumanM@Attack1H02_R.fbx	c2f07439e693fa44aafbe0e6acebb19c
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H02.fbx	Assets/Animations/Enemies/Humanoid/Male/Combat/2H/HumanM@Attack2H02.fbx	81ae9e97c51ac17498f6e7ccda0bb15d
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H03.fbx	Assets/Animations/Enemies/Humanoid/Male/Combat/2H/HumanM@Attack2H03.fbx	d306ea46c5e8f714fbf66ad0800e3bbd
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/Polearm/HumanM@AttackPolearm02.fbx	Assets/Animations/Enemies/Humanoid/Male/Combat/Polearm/HumanM@AttackPolearm02.fbx	976ba432c4f88864ca27b5c08aef7a8f
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Combat/Unarmed/HumanM@AttackPunch02_R.fbx	Assets/Animations/Enemies/Humanoid/Male/Combat/Unarmed/HumanM@AttackPunch02_R.fbx	8d02e449ac9268746afba23edc429e9e
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Idles/HumanM@Idle01.fbx	Assets/Animations/NPC/Male/Idles/HumanM@Idle01.fbx	56fd86b76fc74d24d83522069f5deb9b
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_Forward.fbx	Assets/Animations/NPC/Male/Movement/Walk/HumanM@Walk01_Forward.fbx	c133e3c197c12e04a9dd23bd0966910f
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Social/Conversation/HumanM@Talk01.fbx	Assets/Animations/NPC/Male/Social/Conversation/HumanM@Talk01.fbx	5277e5180e302184fb73653674a14c85
+Assets/Kevin Iglesias/Human Animations/Animations/Male/Work/Gathering/HumanM@Gathering01.fbx	Assets/Animations/NPC/Male/Work/Gathering/HumanM@Gathering01.fbx	618edf69b8f104948a120032f1395d72
+Assets/Tapasya/Combat/ArenaCharacter/Heavy.anim	Assets/Animations/Player/Combat/Axe/Heavy/Arena/Heavy.anim	a2637019b8eeca14ba563867ccfd4ee0
+Assets/Tapasya/Enemies/TigerAssets/TigerBite.anim	Assets/Animations/Enemies/Animals/Tiger/TigerBite.anim	4a003675bc465744ba5df5c6a83c2304
+Assets/Animations/Player/Combat/Parashu/Axe_Light_Forward.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Light_Forward.fbx	ac296747f46c9c14c9214a0d6099d6d4
+Assets/Animations/Player/Combat/Parashu/Axe_Light_Backward.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Light_Backward.fbx	198601327e5c05d43975fcd875a0d9c7
+Assets/Animations/Player/Combat/Parashu/Axe_Heavy_Left.fbx	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Heavy_Left.fbx	cd5d162f879576646be7a10e0ada7acf
+Assets/Animations/Player/Combat/Parashu/Axe_Heavy_Forward_InPlace.anim	Assets/AnimationArchive/Unused/Player/Combat/Parashu/Axe_Heavy_Forward_InPlace.anim	99371576f84e61a4f92049429b2c4380
+Assets/Animations/Player/Combat/Parashu/Unarmed Equip Underarm.fbx	Assets/Animations/Player/Equipment/Unarmed Equip Underarm.fbx	7a4bacda5c8cf0f439a2de1afc40e8f9
+Assets/Animations/Player/Combat/Parashu/Standing Disarm Underarm.fbx	Assets/Animations/Player/Equipment/Standing Disarm Underarm.fbx	d008578948480c84bb5b148ec6049471
+Assets/Animations/Player/Combat/Bow/Standing Equip Bow.fbx	Assets/Animations/Player/Equipment/Standing Equip Bow.fbx	995edc2cc119ee945900ff4e0a57606e
+Assets/Animations/Player/Combat/Bow/Standing Disarm Bow.fbx	Assets/Animations/Player/Equipment/Standing Disarm Bow.fbx	6a40220c296718c46bf6ed130d69f6a6

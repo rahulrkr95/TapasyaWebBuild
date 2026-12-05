@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afd0b33617d74bf9976074b4cb6cf7f9, type: 3}
+  m_Name: Axe
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.CombatStyle
+  unarmed: 0
+  lightCombo:
+  - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+  - {fileID: 11400000, guid: 48efcd6a12c495e4ebfb1ac4d497e25c, type: 2}
+  - {fileID: 11400000, guid: f6440aa899281a04c86274fde58b308d, type: 2}
+  groundChainFinisher: {fileID: 11400000, guid: 139607e6a7a04e86ade72e6ad02aeffc, type: 2}
+  recallFollowUp: {fileID: 11400000, guid: 35ba8241b5961b44582ebe46f2249a15, type: 2}
+  groundChainDoubleStrikeSpeed: 1.4
+  groundChainDoubleStrikeBlendStart: 0.74
+  groundChainDoubleStrikeBlendDuration: 0.18
+  airLightCombo:
+  - {fileID: 11400000, guid: 65cdbb4b6b574f3b942992365ca8957e, type: 2}
+  - {fileID: 11400000, guid: dd72224a23ed43ada0cab8f79d074a75, type: 2}
+  - {fileID: 11400000, guid: a63d46742fa546318abc6adad8260ec5, type: 2}
+  airHeavy: {fileID: 0}
+  heavy: {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+  evade: {fileID: 11400000, guid: 8584892c59d14cb5b6757400252ec06e, type: 2}
+  counter: {fileID: 11400000, guid: 063de794a7466c2409f61ad5dda65be1, type: 2}
+  counterAlternative: {fileID: 0}
+  attackCombos: []
+  lungeReach: 1.5
+  blockState: Base Layer.Combat.Block

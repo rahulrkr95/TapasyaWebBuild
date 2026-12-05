@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8eaf226563744b4090a40e5b414f1c5, type: 3}
+  m_Name: Advancing heavy
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.CombatMove
+  stateName: Base Layer.Combat.AxeHeavyForward
+  playbackSpeed: 1
+  damage: 42
+  heavyAttack: 1
+  cooldown: 0.4
+  hitStart: 0.14
+  hitEnd: 0.82
+  additionalDamageWindows: []
+  comboStart: 0.84
+  comboEnd: 0.96
+  recoveryStart: 0.84
+  recoveryEnd: 0.96
+  recoverySpeed: 1
+  entryBlendDuration: 0.06
+  exitBlendDuration: 0.12
+  invulnerableStart: 0.1
+  invulnerableEnd: 0.65
+  dodgeDistance: 3
+  unblockable: 0
+  dualAxes: 0
+  gripPositionOffset: {x: 0, y: 0, z: 0}
+  gripEulerOffset: {x: 0, y: 0, z: 0}
+  useCustomGripPose: 0
+  customGripLocalPosition: {x: 0, y: 0, z: 0}
+  customGripLocalEulerAngles: {x: 0, y: 0, z: 0}
+  gripReadyProgress: 0.15
+  inPlace: 1
+  forwardDisplacement:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  useBodyHitbox: 0
+  hitBone: 6
+  bodyHitCenter: {x: 0, y: 0, z: 0}
+  bodyHitHalfExtents: {x: 0.22, y: 0.22, z: 0.28}
+  knockbackDistance: 1.65
+  knockbackDuration: 0.22
+  knockdownDuration: 1.8

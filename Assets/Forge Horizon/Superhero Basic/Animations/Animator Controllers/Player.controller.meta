@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b9446b1f57634a229c4f1198272ac4b2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 323395
+  packageName: Superhero Basic
+  packageVersion: 2.0.0
+  assetPath: Assets/Forge Horizon/Superhero Basic/Animations/Animator Controllers/Player.controller
+  uploadId: 1048464

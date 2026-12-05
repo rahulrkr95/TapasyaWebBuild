@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "project_name": "shiva-statue",
+  "folder": "20261030_021117_shiva-statue_01a188f1",
+  "root_task_id": "01a188f1-c682-70e4-b184-eac99a619521",
+  "created_at": "2026-10-29T20:41:17.113Z",
+  "updated_at": "2026-10-29T20:45:41.074Z",
+  "tasks": [
+    {
+      "task_id": "01a188f1-c682-70e4-b184-eac99a619521",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a188f1-c682-70e4-b184-eac99a619521.json",
+      "operation_id": null,
+      "created_at": "2026-10-29T20:41:33.285Z",
+      "updated_at": "2026-10-29T20:41:33.285Z"
+    },
+    {
+      "task_id": "01a188f1-c682-70e4-b184-eac99a619521",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "delivery",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-10-29T20:42:09.191Z",
+      "updated_at": "2026-10-29T20:42:09.191Z"
+    },
+    {
+      "task_id": "01a18968-067d-703f-8b1e-18eddb4e7a86",
+      "task_type": "remesh",
+      "resource": "remesh",
+      "endpoint": "/openapi/v1/remesh",
+      "stage": "android-optimized",
+      "parent_task_id": "01a188f1-c682-70e4-b184-eac99a619521",
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a18968-067d-703f-8b1e-18eddb4e7a86.json",
+      "operation_id": "e7286b5e-1258-48c7-857c-7a3c79726c0d",
+      "created_at": "2026-10-29T20:44:17.942Z",
+      "updated_at": "2026-10-29T20:45:11.575Z"
+    },
+    {
+      "task_id": "01a18968-067d-703f-8b1e-18eddb4e7a86",
+      "task_type": "remesh",
+      "resource": "remesh",
+      "endpoint": "/openapi/v1/remesh",
+      "stage": "optimized-delivery",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-10-29T20:45:41.074Z",
+      "updated_at": "2026-10-29T20:45:41.074Z"
+    }
+  ]
+}

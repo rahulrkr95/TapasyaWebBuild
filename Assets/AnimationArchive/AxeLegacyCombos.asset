@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afd0b33617d74bf9976074b4cb6cf7f9, type: 3}
+  m_Name: AxeLegacyCombos
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.CombatStyle
+  unarmed: 0
+  lightCombo:
+  - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+  - {fileID: 11400000, guid: 48efcd6a12c495e4ebfb1ac4d497e25c, type: 2}
+  - {fileID: 11400000, guid: f6440aa899281a04c86274fde58b308d, type: 2}
+  heavy: {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+  counter: {fileID: 11400000, guid: 469c16bdb9a5b0a4eb891990b8f704b9, type: 2}
+  counterAlternative: {fileID: 11400000, guid: 063de794a7466c2409f61ad5dda65be1, type: 2}
+  attackCombos:
+  - name: Threefold strike
+    sequence: LLL
+    moves:
+    - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+    - {fileID: 11400000, guid: 48efcd6a12c495e4ebfb1ac4d497e25c, type: 2}
+    - {fileID: 11400000, guid: f6440aa899281a04c86274fde58b308d, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  - name: Sage's judgment
+    sequence: LLH
+    moves:
+    - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+    - {fileID: 11400000, guid: 48efcd6a12c495e4ebfb1ac4d497e25c, type: 2}
+    - {fileID: 11400000, guid: 8f4062f7900766b4784295d4b2df3a54, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  - name: Rising wrath
+    sequence: LHL
+    moves:
+    - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+    - {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+    - {fileID: 11400000, guid: 2c4bc270b29c8cf43bd0ba40689d442e, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  - name: Thunder return
+    sequence: HLL
+    moves:
+    - {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+    - {fileID: 11400000, guid: 48efcd6a12c495e4ebfb1ac4d497e25c, type: 2}
+    - {fileID: 11400000, guid: 33b114b803a77d846b77ca21d53f2ad9, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  - name: Mountain breaker
+    sequence: HH
+    moves:
+    - {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+    - {fileID: 11400000, guid: 7a5da56901a1aac4f8ffb25f74eb77c8, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  - name: Twin-axe advance
+    sequence: LHH
+    moves:
+    - {fileID: 11400000, guid: e3229c859d14f8543b32d93d0b4298ee, type: 2}
+    - {fileID: 11400000, guid: 6c21ccb4c58968f4991e7e54d006f03d, type: 2}
+    - {fileID: 11400000, guid: eacac44f47f415643a1e77879d1b882f, type: 2}
+    minimumFinalInputDelay: 0
+    maximumFinalInputDelay: 0
+  lungeReach: 1.5
+  blockState: Base Layer.Combat.Block

@@ -1,0 +1,44 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="TechTree.uss" />
+    <ui:VisualElement class="tech-root">
+        <ui:VisualElement name="techScreen" class="tech-screen branch-0">
+            <ui:VisualElement class="landscape" picking-mode="Ignore" />
+            <ui:VisualElement class="shade" picking-mode="Ignore" />
+            <ui:VisualElement name="characterArt" class="character-art" picking-mode="Ignore" />
+            <ui:VisualElement class="top-bar">
+                <ui:VisualElement class="heading"><ui:Label text="TAPASYA" class="brand" /><ui:Label text="SKILLS" class="brand-subtitle" /></ui:VisualElement>
+                <ui:VisualElement class="branch-tabs">
+                    <ui:Label text="Q" class="keycap" />
+                    <ui:Button name="branch0" text="PHYSICAL COMBOS" class="branch-tab physical-tab"><ui:VisualElement class="tab-emblem" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="branch2" text="BOW COMBOS" class="branch-tab shastra-tab"><ui:VisualElement class="tab-emblem" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="branch1" text="ASTRA / CAST COMBOS" class="branch-tab astra-tab"><ui:VisualElement class="tab-emblem" picking-mode="Ignore" /></ui:Button>
+                    <ui:Label text="E" class="keycap" />
+                </ui:VisualElement>
+                <ui:VisualElement class="points-panel"><ui:Label text="Tapasya Points" class="points-title" /><ui:Label name="pointsValue" text="Coming Soon" class="points-value" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="branch-heading"><ui:Label name="branchTitle" class="branch-title" /><ui:Label name="branchSubtitle" class="branch-subtitle" /></ui:VisualElement>
+            <ui:VisualElement class="workspace">
+                <ui:ScrollView name="treeScroll" mode="Vertical" class="tree-scroll"><ui:VisualElement name="tree" class="tree" /></ui:ScrollView>
+                <ui:ScrollView name="details" mode="Vertical" class="detail-panel">
+                    <ui:VisualElement name="detailPreview" class="detail-preview" picking-mode="Ignore"><ui:VisualElement class="preview-character" /></ui:VisualElement>
+                    <ui:Label name="detailTitle" class="detail-title" />
+                    <ui:Label name="detailTier" class="detail-tier" />
+                    <ui:VisualElement name="detailInputs" class="detail-inputs">
+                        <ui:Label text="Input sequence" class="detail-input-title" />
+                        <ui:VisualElement name="detailSequence" class="move-sequence" picking-mode="Ignore" />
+                        <ui:Label name="detailInputHint" class="detail-input-hint" />
+                        <ui:Label name="detailDevotionCost" class="detail-input-title" />
+                    </ui:VisualElement>
+                    <ui:Label name="detailDescription" class="detail-description" />
+                    <ui:VisualElement class="gold-rule" />
+                    <ui:VisualElement name="detailLevels" class="detail-levels" />
+                    <ui:VisualElement class="gold-rule" />
+                    <ui:Label name="detailState" class="detail-state" />
+                    <ui:Button name="unlockButton" text="UPGRADE" class="unlock-button" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+            <ui:VisualElement class="bottom-bar"><ui:Button name="closeButton" text="Esc   Back" class="back-button" /><ui:Label name="techFooter" text="Q / E   Switch Tab        A / D   Select Skill        Enter   Upgrade" class="footer" /></ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="closedScreen" class="closed-screen hidden"><ui:Label text="TAPASYA" class="brand" /><ui:Button name="reopenButton" text="Open Skills" class="back-button" /></ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

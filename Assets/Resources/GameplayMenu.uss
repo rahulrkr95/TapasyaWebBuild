@@ -1,0 +1,18 @@
+.gameplay-menu-root, .menu-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.hidden { display: none; }
+.pause-button { position: absolute; right: 5%; top: 5%; padding: 12px 20px; font-size: 16px; background-color: rgba(13, 24, 23, 0.94); color: rgb(244, 224, 185); border-width: 1px; border-color: rgb(167, 131, 67); border-radius: 4px; }
+.menu-overlay { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(4, 10, 10, 0.85); padding: 16px; }
+.menu-card { width: 440px; max-width: 95%; padding: 24px 32px; background-color: rgb(13, 24, 23); border-width: 1px; border-color: rgb(167, 131, 67); border-radius: 6px; }
+.menu-brand { font-size: 12px; color: rgb(203, 172, 111); -unity-text-align: middle-center; margin-bottom: 12px; }
+.menu-title { font-size: 32px; -unity-font-style: bold; color: rgb(246, 227, 185); -unity-text-align: middle-center; white-space: normal; }
+.menu-rule { height: 2px; width: 64px; align-self: center; margin-top: 12px; margin-bottom: 16px; background-color: rgb(200, 151, 71); }
+.menu-description { color: rgb(190, 193, 178); font-size: 15px; white-space: normal; -unity-text-align: middle-center; margin-bottom: 18px; }
+.menu-action { min-height: 48px; margin: 0 0 8px 0; padding: 10px; font-size: 18px; background-color: rgb(22, 35, 32); color: rgb(244, 224, 185); border-width: 1px; border-color: rgb(96, 108, 88); border-radius: 3px; }
+.menu-action.primary { background-color: rgb(66, 52, 29); border-color: rgb(167, 131, 67); }
+.menu-action:hover, .menu-action:focus, .pause-button:hover, .pause-button:focus { background-color: rgb(86, 68, 34); border-color: rgb(235, 197, 127); }
+.menu-action:active { background-color: rgb(112, 81, 37); }
+.menu-status { font-size: 12px; color: rgb(168, 175, 158); white-space: normal; -unity-text-align: middle-center; margin-top: 8px; }
+.audio-settings { margin-top: 6px; margin-bottom: 4px; color: rgb(220, 207, 179); }
+.audio-settings .unity-base-field__label { min-width: 58px; font-size: 12px; }
+.audio-settings .unity-slider { min-height: 24px; }
+.menu-card { max-height: 96%; overflow: hidden; }

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5471046d97545e247906b1c08fefaddb, type: 3}
+  m_Name: HindiNpcVoices
+  m_EditorClassIdentifier: 
+  lines:
+  - text: Rama, I am Jamadagni, your father. Learn patience and kindness here. Meet
+      your mother Renuka and our settlement disciple.
+    clip: {fileID: 8300000, guid: 202b0da2eb57cb142b79411eecc050a2, type: 3}
+  - text: These sacred herbs will serve our ritual. You may now follow the mountain
+      path to the summit.
+    clip: {fileID: 8300000, guid: 659768d3b429aa44aaabe65f61857f47, type: 3}
+  - text: Gather the three sacred herb bundles along the forest route, then return
+      to me.
+    clip: {fileID: 8300000, guid: b3b61a1d7cf2a6e4991e536ef39f770c, type: 3}
+  - text: Follow the mountain path. At the summit, prepare yourself for the sacred
+      fire.
+    clip: {fileID: 8300000, guid: daa72b9471342e841a5084099e6c6ac7, type: 3}
+  - text: Strength begins with service, patience, and care for others.
+    clip: {fileID: 8300000, guid: a61de2b1638878c4ca92575ec2f9a79e, type: 3}
+  - text: My son Parshuram, welcome home. Our family and settlement care for one
+      another.
+    clip: {fileID: 8300000, guid: 2311f065531f93f4282109524fb79b2a, type: 3}
+  - text: Please bring water from beside our hut and care for the cows at the cowshed.
+    clip: {fileID: 8300000, guid: 1b46869ffe080cd4997b7df7ed61b0ec, type: 3}
+  - text: Thank you for helping our household, Rama.
+    clip: {fileID: 8300000, guid: b57e519084a76f54bad2c1b793981708, type: 3}
+  - text: Come, little brother. Follow the training route across the clearing. Practice
+      steady movement and balance.
+    clip: {fileID: 8300000, guid: 679b25ec9ca9a20449185ce2119fa82c, type: 3}
+  - text: Welcome, Parshuram. This is our settlement beside your father's hermitage.
+      Speak with your family; use Interact to help and explore.
+    clip: {fileID: 8300000, guid: 9bcf561a57372a241a2b539f30e7f33a, type: 3}
+  - text: Explore the marked forest clearing and return. Follow the gathering route.
+    clip: {fileID: 8300000, guid: f2fe6e84c6b653849a957b591ad649fa, type: 3}
+  - text: Pause at the nearby resting point. Let your attention settle, then return.
+    clip: {fileID: 8300000, guid: 11379db5b1108354a8b4cce39fa16798, type: 3}

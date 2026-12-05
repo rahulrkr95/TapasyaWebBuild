@@ -1,0 +1,44 @@
+.document-root { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.menu-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: #091411; color: #f5ecd4; }
+.artwork { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-image: url("project://database/Assets/Tapasya/UI/MainMenu/HomeSageBackground.png"); -unity-background-scale-mode: scale-and-crop; }
+.shade, .screen-frame { display: none; }
+.menu-content { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.brand { position: absolute; left: 4%; top: 10.2%; width: 40%; }
+.eyebrow { display: none; }
+.title { font-size: 104px; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); -unity-font-style: normal; color: #fff5db; margin: 0; padding: 0; }
+.game-subtitle { font-size: 19px; color: #e9c06d; margin: 0 0 0 17px; padding: 0; }
+.title-rule { height: 1px; width: 92%; margin: 12px 0 13px 17px; background-color: #c49d50; }
+.subtitle { font-size: 20px; color: #f5ecd4; margin: 0 0 0 17px; padding: 0; -unity-font-style: italic; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); white-space: normal; }
+#homeContent { position: absolute; left: 4%; top: 40.6%; width: 37.5%; }
+.section-heading { flex-direction: row; margin-bottom: 14px; }
+.section-label { font-size: 15px; color: #e9c06d; margin: 0; padding: 0; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.section-rule, .section-index, .mode-number { display: none; }
+.mode { flex-direction: row; align-items: center; justify-content: space-between; margin: 0 0 15px; padding: 11px 22px 13px 31px; height: 105px; border-width: 1px; border-radius: 5px; white-space: normal; transition-duration: 0.18s; flex-shrink: 0; color: #fff2cf; }
+.mode-copy { flex-grow: 1; flex-shrink: 1; }
+.story { background-color: rgba(12, 29, 20, 0.64); border-color: #e7c15e; border-left-width: 5px; }
+.endless { background-color: rgba(9, 25, 20, 0.7); border-color: #c9a65e; }
+.story:hover, .story:focus { background-color: rgba(66, 63, 28, 0.83); border-color: #ffe69b; }
+.endless:hover, .endless:focus { background-color: rgba(40, 58, 36, 0.85); border-color: #ffe69b; }
+.mode:active { background-color: #4c4b29; }
+.chapter-state { font-size: 13px; color: #edc875; margin: 0 0 1px; padding: 0; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.mode-title { font-size: 34px; margin: 0; padding: 0; -unity-font-style: normal; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.mode-description { font-size: 16px; margin: 0; padding: 0; color: #f2e7cf; -unity-font-style: italic; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); white-space: normal; }
+.mode-arrow { font-size: 33px; margin: 0 0 0 9px; padding: 0; color: #f2dfac; }
+.tech-tree-entry { flex-direction: row; align-items: center; min-height: 43px; margin: 0; padding: 3px 0; font-size: 15px; color: #f5e9c9; background-color: transparent; border-width: 0; border-radius: 3px; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.skills-entry { align-self: flex-start; padding-right: 12px; }
+.tech-tree-entry:hover, .tech-tree-entry:focus { color: #ffe6a2; background-color: rgba(48, 64, 39, 0.72); }
+.settings-entry { position: absolute; top: 4%; right: 2.5%; min-height: 48px; padding: 5px 14px; border-width: 1px; border-color: #c9a65e; border-radius: 5px; background-color: rgba(12, 19, 14, 0.82); }
+.settings-entry:hover, .settings-entry:focus { border-color: #ffe69b; }
+.choosing-chapter .settings-entry { display: none; }
+.utility-icon { width: 29px; height: 29px; margin-right: 12px; -unity-background-image-tint-color: #f1dfb4; }
+.lotus-icon { background-image: url("project://database/Assets/Tapasya/UI/MainMenu/HomeLotus.svg"); }
+.settings-icon { width: 24px; height: 24px; margin-right: 8px; background-image: url("project://database/Assets/Tapasya/UI/MainMenu/HomeSettings.svg"); -unity-background-image-tint-color: #e9bd63; }
+.status { position: absolute; left: 4%; bottom: 10%; font-size: 12px; color: #e1b774; white-space: normal; }
+.footer { position: absolute; left: 4.4%; right: 6%; bottom: 6.4%; flex-direction: row; justify-content: space-between; }
+.art-caption { display: none; }
+.hidden { display: none; }
+.home-atmosphere { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.choosing-chapter .brand { position: relative; left: auto; top: auto; width: auto; }
+.choosing-chapter .title { -unity-font-definition: url("project://database/Assets/Tapasya/UI/MainMenu/Fonts/KaushanScript-Regular.ttf"); }
+.choosing-chapter .artwork { background-image: url("project://database/Assets/Tapasya/UI/MainMenu/ParashuramaTapasya.png"); }
+.choosing-chapter .status { left: 0; bottom: 0; }

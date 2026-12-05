@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6edf45965757e841b3a2b16cf41be2d, type: 3}
+  m_Name: AstraVisuals
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.AstraVisualLibrary
+  agniImpactSpell: {fileID: 11400000, guid: 3baec1675e7f6da3141f3c95b8b2bc58, type: 2}
+  himaBurstSpell: {fileID: 11400000, guid: e8ce98896fbfd241a5b4d3fad0db6b52, type: 2}
+  himaFrozenSpell: {fileID: 11400000, guid: 1a0cc8deb60e2a97f42435ca2a2e733c, type: 2}
+  bhargavaLandingSpell: {fileID: 11400000, guid: 4444f725a7bea0e3deb7ef2ea78734fa, type: 2}
+  bhookampPoundSpell: {fileID: 11400000, guid: bd490e35437b0f00acb43125086cbcab, type: 2}
+  bhookampGroundFireSpell: {fileID: 11400000, guid: 4444f725a7bea0e3deb7ef2ea78734fa, type: 2}
+  divineImpactSpell: {fileID: 11400000, guid: 7098cbee1c945749da6e537b7e43c2c0, type: 2}
+  nagapashaBindSpell: {fileID: 11400000, guid: 0f34a8965fe2cefbf58e8e4e0a5e2d55, type: 2}
+  projectiles:
+  - {fileID: 7606620699271223679, guid: 5aa2236667d208e41a28e0f79695320a, type: 3}
+  - {fileID: 7865134773366943936, guid: ca9ff8d9a7cfbd24a9968357a2fb9b59, type: 3}
+  - {fileID: 0}
+  fireExplosion: {fileID: 5263261513851132598, guid: 870a10c1f420abb4598b34344a9e7823, type: 3}
+  fireBurst: {fileID: 8829451551789304542, guid: 244b1cc8940bd0844a05812855fbe45d, type: 3}
+  fireSpriteMaterial: {fileID: 2100000, guid: 71e3311ab6fc55040af0fdbb8d72e0f1, type: 2}
+  groundFire: {fileID: 1255053967005034563, guid: 2ee7574cb1211da4ba89d1838327b5c4, type: 3}
+  boulder: {fileID: 4485714884639539626, guid: 9503c1c726bcf56458f5766baf8bb524, type: 3}
+  varunaImpact: {fileID: 5911893088733641442, guid: f6573a110c1967643a98d0efdba24be8, type: 3}
+  pashupataInvocation: {fileID: 8644861730782453898, guid: b64478a730dfa2341bc02911953ad4e9, type: 3}
+  pashupataImpact: {fileID: 5263261513851132598, guid: 870a10c1f420abb4598b34344a9e7823, type: 3}
+  himaBurst: {fileID: 1920325297268671343, guid: 889dd67908ff48640a817f0b0074814e, type: 3}
+  himaParticleShader: {fileID: 4800000, guid: 742ad71bd7444da094a01e5413e08bbd, type: 3}
+  himaFrozenMaterial: {fileID: 2100000, guid: 492c7204be3b452ca521d9705def364d, type: 2}
+  varunaRange: 9
+  varunaRadius: 0.75
+  varunaDamage: 25
+  agniVisualScale: 2.2
+  agniExplosionRadius: 3
+  agniDamage: 35
+  bhookampFirstRadius: 3
+  bhookampFinalRadius: 5
+  groundFireDuration: 4
+  groundFireDamagePerSecond: 8
+  groundStrikeTimes:
+  - 0.1401515
+  - 0.3219697
+  - 0.5037879
+  - 0.80303025

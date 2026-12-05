@@ -1,0 +1,17 @@
+var assembly = typeof(UnityEditor.Editor).Assembly;
+var gameViewType = assembly.GetType("UnityEditor.GameView");
+var gameView = UnityEditor.EditorWindow.GetWindow(gameViewType);
+var flags = System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance;
+var selected = gameViewType.GetProperty("selectedSizeIndex", flags);
+UnityEditor.SessionState.SetInt("Tapasya.SkillTree.PreviousGameViewSize", (int)selected.GetValue(gameView));
+var sizesType = assembly.GetType("UnityEditor.GameViewSizes");
+var sizes = typeof(UnityEditor.ScriptableSingleton<>).MakeGenericType(sizesType).GetProperty("instance").GetValue(null);
+var group = sizesType.GetMethod("GetGroup").Invoke(sizes, new object[] { gameViewType.GetProperty("currentSizeGroupType", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic).GetValue(null) });
+var sizeType = assembly.GetType("UnityEditor.GameViewSize");
+var fixedType = assembly.GetType("UnityEditor.GameViewSizeType");
+var size = System.Activator.CreateInstance(sizeType, new object[] { System.Enum.ToObject(fixedType, 1), 1672, 941, "Tapasya Skill Tree Reference" });
+group.GetType().GetMethod("AddCustomSize").Invoke(group, new object[] { size });
+var total = (int)group.GetType().GetMethod("GetTotalCount").Invoke(group, null);
+selected.SetValue(gameView, total - 1);
+gameView.Repaint();
+return "Reference resolution selected";

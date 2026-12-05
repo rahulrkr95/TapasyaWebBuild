@@ -1,0 +1,23 @@
+SCENE DEPENDENCY Assets/Tapasya/Scenes/MeleeEnemyArena.unity : Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Deer.controller
+Deer.Base Layer.Blend Tree > Blend Tree | Deer_001_idle | Assets/ithappy/Animals_FREE/Meshes/Deer_001.fbx
+Deer.Base Layer.Blend Tree > Blend Tree > BlendTree | Deer_001_walk | Assets/ithappy/Animals_FREE/Meshes/Deer_001.fbx
+Deer.Base Layer.Blend Tree > Blend Tree > BlendTree | Deer_001_run | Assets/ithappy/Animals_FREE/Meshes/Deer_001.fbx
+SCENE DEPENDENCY Assets/Tapasya/Scenes/MeleeEnemyArena.unity : Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/StarterAssetsThirdPerson.controller
+StarterAssetsThirdPerson.Base Layer.Idle Walk Run Blend > Blend Tree | Idle | Assets/Animations/Player/Locomotion/StarterAssets/Stand--Idle.anim.fbx
+StarterAssetsThirdPerson.Base Layer.Idle Walk Run Blend > Blend Tree | Walk_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N.anim.fbx
+StarterAssetsThirdPerson.Base Layer.Idle Walk Run Blend > Blend Tree | Run_N | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N.anim.fbx
+StarterAssetsThirdPerson.Base Layer.InAir | InAir | Assets/Animations/Player/Locomotion/StarterAssets/Jump--InAir.anim.fbx
+StarterAssetsThirdPerson.Base Layer.JumpLand > Blend Tree | JumpLand | Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx
+StarterAssetsThirdPerson.Base Layer.JumpLand > Blend Tree | Walk_N_Land | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Walk_N_Land.anim.fbx
+StarterAssetsThirdPerson.Base Layer.JumpLand > Blend Tree | Run_N_Land | Assets/Animations/Player/Locomotion/StarterAssets/Locomotion--Run_N_Land.anim.fbx
+StarterAssetsThirdPerson.Base Layer.JumpStart | JumpStart | Assets/Animations/Player/Locomotion/StarterAssets/Jump--Jump.anim.fbx
+SCENE DEPENDENCY Assets/Tapasya/Scenes/ChildhoodAshram.unity : Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/StarterAssetsThirdPerson.controller
+SCENE DEPENDENCY Assets/Tapasya/Scenes/ChildhoodAshram.unity : Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Deer.controller
+SCENE DEPENDENCY Assets/Tapasya/Scenes/ChildhoodAshram.unity : Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Dog.controller
+Dog.Base Layer.Blend Tree > Blend Tree | Dog_001_idle | Assets/ithappy/Animals_FREE/Meshes/Dog_001.fbx
+Dog.Base Layer.Blend Tree > Blend Tree > BlendTree | Dog_001_walk | Assets/ithappy/Animals_FREE/Meshes/Dog_001.fbx
+Dog.Base Layer.Blend Tree > Blend Tree > BlendTree | Dog_001_run | Assets/ithappy/Animals_FREE/Meshes/Dog_001.fbx
+SCENE DEPENDENCY Assets/Tapasya/Scenes/ChildhoodAshram.unity : Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Chicken.controller
+Chicken.Base Layer.Blend Tree > Blend Tree | Chicken_001_idle | Assets/ithappy/Animals_FREE/Meshes/Chicken_001.fbx
+Chicken.Base Layer.Blend Tree > Blend Tree > BlendTree | Chicken_003_walk | Assets/ithappy/Animals_FREE/Meshes/Chicken_001.fbx
+Chicken.Base Layer.Blend Tree > Blend Tree > BlendTree | Chicken_002_run | Assets/ithappy/Animals_FREE/Meshes/Chicken_001.fbx

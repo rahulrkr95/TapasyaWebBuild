@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47de053719a081d459a07d0baeb46a88, type: 3}
+  m_Name: Playlist
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Audio.MusicPlaylist
+  menu: {fileID: 8300000, guid: 6df9cbe761d84c08b9979ff50d1f9cd7, type: 3}
+  chapterOne: {fileID: 8300000, guid: 1afa01f9fb5b42768881f0dca06bd222, type: 3}
+  arenaBoss: {fileID: 8300000, guid: ddc7599eb8b2ab6449c8d277946f8e85, type: 3}
+  combat:
+  - {fileID: 8300000, guid: 418ac59af47ab6044a0900ed780ef6ff, type: 3}
+  - {fileID: 8300000, guid: 29c426c9ac9d2e94180cdc98dd23355d, type: 3}

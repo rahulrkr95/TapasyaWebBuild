@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Arena
+  m_Controller: {fileID: 9100000, guid: f1130cfbe76e79a4d9729145e7579684, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: e0a95895a9cadf24c9c67e7258838b3f, type: 3}
+    m_OverrideClip: {fileID: 7400000, guid: a2637019b8eeca14ba563867ccfd4ee0, type: 2}

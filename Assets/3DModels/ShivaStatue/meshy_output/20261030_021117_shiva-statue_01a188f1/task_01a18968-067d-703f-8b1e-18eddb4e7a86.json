@@ -1,0 +1,32 @@
+{
+  "id": "01a18968-067d-703f-8b1e-18eddb4e7a86",
+  "type": "remesh",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1793306658493,
+  "progress": 100,
+  "started_at": 1793306658504,
+  "finished_at": 1793306699885,
+  "expires_at": 1793565899885,
+  "task_error": null,
+  "model_url": "",
+  "model_urls": {
+    "fbx": "https://assets.meshy.ai/45277609-4fb6-4136-9184-0ceb099553b8/tasks/01a18968-067d-703f-8b1e-18eddb4e7a86/output/model.fbx?Expires=1793565899&Signature=Fbv6Vwzg0GXib4Libbv41SpiNM5LhRZcOybTRoxYl4pESZo6O8I0MnW~CzX1pyArzO5~tKXlKlnBtGFdcGgpZZ2P1sqyt6QOGJKzhmarc3elT76FlXVx~SaZgRcBDGH38RPapAwQJuXHZYVeqPAdAxjoh3mZP22at3KXL5hAsX~38wF0LwNqIHWVhPZ~KuLvfO9HrTwf7~M5W6A7~wYe2u7uC4OCPPuUJHfR51IRTN1XVc~w3NO5s2LP-AzIw3891q6HcrPoBVmTRd6kcZ0Nd4m56oOHgr4JOR8NlTu~1eekfvOheKJsY-vOMvXn7guNKfxejqr1z7S-4v5hwAEiEw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/45277609-4fb6-4136-9184-0ceb099553b8/tasks/01a18968-067d-703f-8b1e-18eddb4e7a86/output/preview.png?Expires=1793565899&Signature=FC3hFIlaMDwva1sSdb5l5Q32YfYagQC3iPtVsXZtrimfoGN2YiaYzYCWHDUOWRSXP~fDXJdNB9vQbAAnjkKB0-sKnPh2cW42-wnzBM8LVa-ulwd7EBeazsdfQ-C8O5zEvWZN-J~wewTx8p6xX87buUa6K~eoDQ799u59BmTyM-JpZwFEyic9zFPG~9NJ-PdTCbCbYn3rUPiy4B1H8AJDoOT05k-BJz6b~oEcvIozpoClRRv03YQKmFV0YuCVZipmHbPlqmP97uf-DpUR4JGhwY0uWadWEmWsiUt3yQl4mR-FGM2~-HHePNl-NaSBaalwLost3iecgGw4drXwcQW8qw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "",
+      "normal": "https://assets.meshy.ai/45277609-4fb6-4136-9184-0ceb099553b8/tasks/01a18968-067d-703f-8b1e-18eddb4e7a86/output/texture_0_normal.png?Expires=1793565899&Signature=Fg4mDOkXn-nj0uQkDCOiX9PwZBepSlb27Pqmo10Jtno9sjSaGJdi-FESwm9EsJyU29J6m4uByxrWkgMxeTU1YrZfOWv3EcN8vmvQvTkrNWBbrbqx2xYN1tVSnRe273DwGT4Bo37M2ig9mXc-tVj2mqxAVfbapCXbMkgJI-gAa7J6om1G-j8Ix3psppp2s11nQWhfivX7muP-6F8ODpteFTJw-xKEdePFGCGB9b~DevxXQdEmh6etvFU0Zb6lc35Brhz12nuM1fkyV-2lxXLnf6rYjjxkC6BIUBG2pG5WDKvX2NCqecOqghjpniaAK3Md2kStdnXNWqXerWDA3FWoQw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 5
+}

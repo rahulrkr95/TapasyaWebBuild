@@ -1,0 +1,11 @@
+# Combat impacts and enemy attack choices
+
+EnemyAI samples the player's guard once when an in-range attack is committed, after cooldown and attack-slot checks. A raised guard selects heavy; otherwise heavyAttackProbability defaults to 0.20. Changing guard during the visible windup does not change the committed attack. Heavy attacks use a separate animation, at least 1.25 seconds of windup (or 1.4 times the configured minimum), 1.75 times light damage and at least 0.8 metres of knockback. All five enemy prefabs have heavy animation assets.
+
+Enemy heavies are parryable. A normal blocked heavy rolls heavyGuardBreakChance (default 0.50) once on contact. Perfect parry resolves first, and the existing counter protection rejects subsequent damage. Enemy light/heavy classification is explicit, so a high-damage enemy light attack is still a light attack. Blocking consumes stamina and pushes the defender; blocked lights do not roll for guard breaking. Existing explicitly unblockable special moves retain their behavior.
+
+CombatCameraShake uses a short Cinemachine impulse for successful light hits and a stronger, longer impulse for heavy hits. Player damage, guard impacts and parries retain their own camera impulses. LightThrowable emits an attacker camera impulse only after EnemyDamageReceiver returns Hit; walls and ignored collisions do not trigger this feedback. Each thrown prop damages once per throw. Throws aim at the camera centre ray and compensate for gravity to the selected point.
+
+Pickup/throw: F on keyboard, X on a gamepad, or the PICK UP / THROW screen button. Nearby unobstructed objects must be no heavier than 5 kg and no larger than 0.9 m. Holding a prop suppresses melee, guard and bow conflicts. Dodge or damage cancels the interaction and drops the object. The supplied Armature@Throw Object.fbx is stored in Assets/Animations/Player/Interaction with its GUID preserved.
+
+Validation: Tools use live Play mode with the real damage receiver, guard pose, enemy attack commitment and animation bridge. Artifacts/CombatImpactReview/validation.txt records distribution, block knockback, parry protection and committed attack checks. The ordered hitbox recording verifies damage samples for every configured strike phase, stationary forward-heavy motion, real counters, pickup and a real thrown hit plus camera feedback.

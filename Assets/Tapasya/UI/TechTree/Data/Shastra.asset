@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 649d6749632816c4ba0bed876e684fa2, type: 3}
+  m_Name: Shastra
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.TechTree.TechBranchDefinition
+  branch: 2
+  displayName: Shastra
+  subtitle: Shastra combos.
+  upgrades:
+  - {fileID: 11400000, guid: 1e4e4289cf4bc784fae1f2516cce7b58, type: 2}
+  - {fileID: 11400000, guid: 78d655c06c6a91848a0e1e52b3269342, type: 2}
+  - {fileID: 11400000, guid: 17fb9c5451ba45a4aad1cfb059447e02, type: 2}

@@ -1,0 +1,120 @@
+.tech-document, .tech-root { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.tech-root { background-color: #0e0b09; color: #f4e3bb; }
+.tech-screen { flex-grow: 1; padding: 24px 28px 16px; }
+.landscape, .shade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.landscape { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/SkillTreeBackdrop.png"); background-size: cover; opacity: 0.8; }
+.shade { background-color: rgba(9, 8, 7, 0.35); }
+.character-art { position: absolute; left: -42px; top: 135px; bottom: -40px; width: 29%; background-size: contain; background-position: center bottom; background-repeat: no-repeat; }
+.branch-0 .character-art, .branch-0 .preview-character { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/ParashuramaPhysical.png"); }
+.branch-2 .character-art, .branch-2 .preview-character { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/ParashuramaShastra-v3.png"); }
+.branch-1 .character-art, .branch-1 .preview-character { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/ParashuramaAstra.png"); }
+.top-bar { flex-direction: row; align-items: center; height: 104px; flex-shrink: 0; }
+.heading { width: 21%; flex-shrink: 0; }
+.brand { font-size: 50px; color: #efb86a; -unity-font-style: bold; }
+.brand-subtitle { font-size: 21px; color: #efc786; border-top-width: 3px; border-top-color: #6d1e12; margin-right: 42px; -unity-text-align: middle-center; }
+.branch-tabs { flex-direction: row; align-items: center; flex-grow: 1; }
+.keycap { font-size: 20px; border-width: 1px; border-color: #ae8751; border-radius: 3px; padding: 4px 8px; margin: 0 10px; }
+.branch-tab { flex-grow: 1; flex-basis: 0; height: 70px; margin: 0 6px; background-color: rgba(12, 10, 8, 0.9); background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/Frame.svg"); border-width: 1px; border-color: #765329; border-radius: 2px; color: #dba85f; font-size: 25px; -unity-text-align: middle-center; }
+.branch-tab:hover { background-color: #3c2511; border-color: #ffd078; }
+.branch-tab.active-tab { color: #fff1c7; background-color: #51300b; border-color: #ffce71; border-width: 2px; -unity-text-outline-width: 0.3px; -unity-text-outline-color: #f5b13b; }
+.points-panel { width: 16%; margin-left: 20px; padding: 12px; border-width: 1px; border-color: #916a38; background-color: rgba(23, 16, 12, 0.8); align-items: center; }
+.points-title { font-size: 21px; }
+.points-value { font-size: 17px; color: #cda367; margin-top: 5px; }
+.branch-heading { flex-direction: row; align-items: center; margin-left: 24%; padding: 18px 0; border-bottom-width: 1px; border-bottom-color: #a57532; flex-shrink: 0; }
+.branch-title { font-size: 24px; color: #f6ce7d; margin-right: 18px; }
+.branch-subtitle { font-size: 18px; white-space: normal; flex-shrink: 1; }
+.workspace { flex-direction: row; flex-grow: 1; min-height: 0; margin-top: 18px; margin-left: 23%; }
+.tree-scroll { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.unity-scroll-view__content-viewport { overflow: hidden; }
+.tree { padding-right: 16px; flex-shrink: 0; }
+.skill-row { flex-direction: row; align-items: center; flex-shrink: 0; min-height: 156px; border-width: 1px; border-color: #916127; margin-bottom: 14px; padding: 14px 18px; background-color: rgba(14, 11, 8, 0.8); background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/Frame.svg"); }
+.row-copy { width: 39%; padding-right: 15px; }
+.row-title { font-size: 24px; color: #f5d889; white-space: normal; }
+.row-description { font-size: 15px; white-space: normal; margin-top: 8px; }
+.input-hint { color: #e2b46a; font-size: 17px; margin-top: 12px; white-space: normal; }
+.level-track { flex-direction: row; flex-grow: 1; align-items: center; justify-content: space-around; }
+.level-node { align-items: center; background-color: rgba(14, 11, 9, 0); border-width: 0; margin: 0; padding: 3px; flex-grow: 1; flex-basis: 0; }
+.node-medallion { width: 78px; height: 78px; border-radius: 50px; border-width: 2px; border-color: #8b7b66; background-color: #171411; align-items: center; justify-content: center; }
+.node-icon { width: 50px; height: 50px; -unity-background-image-tint-color: #a1917c; }
+.selected-node .node-medallion { border-color: #ffcf76; background-color: #54310c; border-width: 3px; }
+.selected-node .node-icon { -unity-background-image-tint-color: #ffdb8c; }
+.level-node:hover .node-medallion { border-color: #ffcd76; }
+.level-caption { color: #edcf94; font-size: 17px; margin-top: 6px; }
+.level-state { color: #a69882; font-size: 11px; margin-top: 3px; white-space: normal; -unity-text-align: middle-center; }
+.connector { height: 1px; width: 12px; background-color: #8a7151; flex-shrink: 0; }
+.physical-stats { flex-direction: row; justify-content: space-around; margin-top: 20px; margin-bottom: 25px; flex-shrink: 0; }
+.stat-node { flex-grow: 1; flex-basis: 0; align-items: center; background-color: rgba(16, 12, 8, 0.4); border-width: 0; padding: 5px; margin: 0 5px; }
+.stat-ring { width: 154px; height: 154px; flex-shrink: 0; background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/Ring.svg"); align-items: center; justify-content: center; }
+.stat-icon { width: 42px; height: 42px; -unity-background-image-tint-color: #ebbc71; margin-bottom: 7px; }
+.stat-title { font-size: 17px; color: #f7d58f; -unity-text-align: middle-center; white-space: normal; }
+.stat-rank { font-size: 15px; margin-top: 7px; color: #f1dfbb; }
+.stat-node:hover, .stat-node.selected-node { background-color: rgba(118, 74, 19, 0.24); }
+.section-title { color: #f4ce87; -unity-text-align: middle-center; font-size: 23px; margin-top: 14px; margin-bottom: 18px; border-top-width: 1px; border-top-color: #97672c; padding-top: 15px; }
+.unarmed-track { flex-direction: row; justify-content: space-around; padding: 10px; }
+.unarmed-track .node-medallion { width: 102px; height: 102px; }
+.regeneration { margin: 0 14px; padding: 10px 16px; border-width: 1px; border-color: #9c7337; background-color: #1c160d; color: #f3d293; font-size: 19px; }
+.detail-panel { width: 29%; min-width: 285px; margin-left: 8px; padding: 18px; border-width: 1px; border-color: #aa7937; background-color: rgba(17, 12, 9, 0.94); background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/Frame.svg"); }
+.detail-preview { height: 166px; border-width: 1px; border-color: #9a743d; overflow: hidden; background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/SkillTreeBackdrop.png"); background-size: cover; }
+.preview-character { flex-grow: 1; min-height: 0; background-size: contain; background-repeat: no-repeat; background-position: center; background-color: rgba(15, 10, 5, 0.5); }
+.detail-title { color: #f7ce7c; font-size: 27px; margin-top: 17px; white-space: normal; }
+.detail-tier { font-size: 18px; color: #dcb870; margin-top: 5px; }
+.detail-description { font-size: 18px; white-space: normal; margin-top: 15px; }
+.gold-rule { height: 1px; background-color: #775127; margin-top: 17px; margin-bottom: 12px; }
+.detail-level { font-size: 16px; white-space: normal; margin-bottom: 13px; color: #b9a98a; }
+.detail-level.available { color: #ffda88; }
+.detail-state { font-size: 17px; color: #e6bd76; -unity-text-align: middle-center; white-space: normal; }
+.unlock-button { margin-top: 12px; height: 52px; background-color: #62370b; border-width: 2px; border-color: #ffd37e; color: #fff1ca; font-size: 23px; background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/Frame.svg"); }
+.unlock-button:disabled { background-color: #292016; border-color: #8d7046; color: #b49b74; }
+.bottom-bar { flex-direction: row; align-items: center; justify-content: space-between; border-top-width: 1px; border-top-color: #8c602c; margin-top: 20px; padding-top: 12px; flex-shrink: 0; }
+.back-button { padding: 6px 12px; min-height: 36px; background-color: #17130f; border-width: 1px; border-color: #b08a50; color: #f1dfbd; font-size: 18px; }
+.footer { font-size: 16px; color: #d8c6a3; white-space: normal; }
+.closed-screen { flex-grow: 1; align-items: center; justify-content: center; }
+.hidden { display: none; }
+.portrait .character-art { opacity: 0.22; width: 58%; }
+.portrait .heading { width: 25%; }
+.portrait .brand { font-size: 28px; }
+.portrait .brand-subtitle { font-size: 14px; margin-right: 5px; }
+.portrait .branch-tab { font-size: 17px; margin: 0 3px; }
+.portrait .keycap, .portrait .points-panel { display: none; }
+.portrait .branch-heading, .portrait .workspace { margin-left: 0; }
+.portrait .workspace { flex-direction: column; }
+.portrait .detail-panel { width: auto; min-width: 0; height: 32%; margin-top: 12px; }
+.portrait .detail-preview { display: none; }
+.portrait .footer { font-size: 12px; }
+.tech-root Label, .tech-root Button { -unity-font-style: normal; }
+.brand { -unity-font-style: normal; }
+.unlock-button { -unity-text-align: middle-center; }
+.lock-icon { position: absolute; bottom: -5px; width: 22px; height: 27px; }
+.branch-tab { padding-top: 12px; white-space: normal; }
+.tab-emblem { position: absolute; top: -30px; align-self: center; width: 58px; height: 58px; border-radius: 30px; border-width: 1px; border-color: #bf8d43; background-color: #15100a; background-size: 70% 70%; background-position: center; background-repeat: no-repeat; -unity-background-image-tint-color: #f0b65f; }
+.physical-tab .tab-emblem { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeIcons/fist.svg"); }
+.astra-tab .tab-emblem { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeIcons/flame.svg"); }
+.active-tab .tab-emblem { border-color: #ffdb8d; background-color: #39260f; }
+
+.selected-node .node-medallion { background-image: url("project://database/Assets/Tapasya/UI/TechTree/Art/SelectedRing.svg"); background-size: 100% 100%; border-width: 0; }
+.branch-1 .skill-row { min-height: 140px; margin-bottom: 10px; padding-top: 10px; padding-bottom: 10px; }
+.branch-1 .row-title { font-size: 22px; }
+.branch-1 .row-description { font-size: 14px; margin-top: 6px; }
+.branch-1 .input-hint { font-size: 16px; margin-top: 7px; }
+.branch-2 .skill-row { min-height: 188px; }
+.connector { margin-bottom: 38px; }
+.unarmed-track { align-items: center; }
+.branch-2 .node-icon { -unity-background-image-tint-color: #ffffff; background-size: contain; background-repeat: no-repeat; }
+.branch-2 .character-art { left: 0; }
+.branch-2 .character-art { bottom: 40px; }
+.branch-2 .workspace, .branch-2 .branch-heading { margin-left: 26%; }
+.branch-2.portrait .workspace, .branch-2.portrait .branch-heading { margin-left: 0; }
+
+.move-reference { flex-direction: row; align-items: center; flex-shrink: 0; min-height: 48px; margin: 3px 0; padding: 6px 12px; background-color: rgba(30, 21, 14, 0.95); border-width: 1px; border-color: #765329; }
+.move-reference:hover, .move-reference:focus, .move-reference.selected-node { background-color: #51300b; border-color: #ffce71; }
+.reference-icon { width: 26px; height: 26px; margin-right: 11px; flex-shrink: 0; -unity-background-scale-mode: scale-to-fit; }
+.move-reference-text { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.move-sequence { flex-direction: row; flex-wrap: wrap; margin-top: 4px; }
+.move-input-key { width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center; margin: 0 5px 2px 0; border-width: 1px; border-radius: 18px; border-color: rgb(218, 184, 119); background-color: rgba(18, 23, 22, 0.58); }
+.move-input-hold { width: 68px; flex-direction: row; }
+.move-input-hold Label { font-size: 13px; }
+.move-input-icon { width: 30px; height: 30px; flex-shrink: 0; }
+
+.detail-inputs { margin-top: 12px; }
+.detail-input-title { color: #dcb870; font-size: 16px; }
+.detail-input-hint { font-size: 16px; white-space: normal; margin-top: 4px; }

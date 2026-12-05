@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="GameplayMenu.uss" />
+    <ui:VisualElement class="menu-layer" picking-mode="Ignore">
+        <ui:Button name="pauseButton" text="II  PAUSE" class="pause-button" />
+        <ui:VisualElement name="menuOverlay" class="menu-overlay hidden">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="T A P A S Y A" class="menu-brand" />
+                <ui:Label name="menuTitle" text="PAUSED" class="menu-title" />
+                <ui:VisualElement class="menu-rule" />
+                <ui:Label name="menuDescription" class="menu-description" />
+                <ui:Button name="resumeButton" text="Resume Battle" class="menu-action primary" />
+                <ui:Button name="techTreeButton" text="Tech Tree" class="menu-action" />
+                <ui:Button name="restartButton" text="Restart" class="menu-action" />
+                <ui:Button name="mainMenuButton" text="Main Menu" class="menu-action" />
+                <ui:Button name="settingsButton" text="Settings" class="menu-action" />
+                <ui:Label name="menuStatus" class="menu-status" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: bb16e88cec3b479b9b4c9a801f476ccf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 323395
+  packageName: Superhero Basic
+  packageVersion: 2.0.0
+  assetPath: Assets/Forge Horizon/Superhero Basic/Scripts/SuperheroBasicInputState.cs
+  uploadId: 1048464

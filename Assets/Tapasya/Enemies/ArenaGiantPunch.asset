@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8eaf226563744b4090a40e5b414f1c5, type: 3}
+  m_Name: ArenaGiantPunch
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.CombatMove
+  animationClip: {fileID: 0}
+  additionalAnimationClips: []
+  groundFollowUp: {fileID: 0}
+  groundFollowUpClip: {fileID: 0}
+  stateName: Base Layer.Combat.Light1
+  animationSlot: {fileID: 0}
+  playbackSpeed: 1
+  damage: 15
+  launchSpeed: 0
+  groundImpactRadius: 0
+  aerialAttack: 0
+  slamToGround: 0
+  airSuspension: 0.32
+  heavyAttack: 0
+  cooldown: 0.15
+  hitStart: 0.47
+  hitEnd: 0.56
+  additionalDamageWindows: []
+  comboStart: 0.45
+  comboEnd: 0.85
+  allowHitCancels: 1
+  cancelStart: 0.45
+  cancelEnd: 0.95
+  cancelIntoAttack: 1
+  cancelIntoDodge: 1
+  cancelIntoJump: 1
+  cancelIntoWeaponSwitch: 1
+  recoveryStart: 1
+  recoveryEnd: 1
+  recoverySpeed: 1
+  entryBlendDuration: 0
+  exitBlendDuration: 0.12
+  invulnerableStart: 0.1
+  invulnerableEnd: 0.65
+  dodgeDistance: 3
+  dodgeBackwardClip: {fileID: 0}
+  dodgeLeftClip: {fileID: 0}
+  dodgeRightClip: {fileID: 0}
+  unblockable: 0
+  dualAxes: 0
+  gripPositionOffset: {x: 0, y: 0, z: 0}
+  gripEulerOffset: {x: 0, y: 0, z: 0}
+  useCustomGripPose: 0
+  customGripLocalPosition: {x: 0, y: 0, z: 0}
+  customGripLocalEulerAngles: {x: 0, y: 0, z: 0}
+  gripReadyProgress: 0.15
+  inPlace: 0
+  forwardDisplacement:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  useBodyHitbox: 0
+  useForwardHitbox: 0
+  hitBone: 6
+  bodyHitCenter: {x: 0, y: 0, z: 0}
+  bodyHitHalfExtents: {x: 0.22, y: 0.22, z: 0.28}
+  pushAlongAttackerMotion: 0
+  knockbackDistance: 1.2
+  knockbackDuration: 0.25
+  knockdownDuration: 0
+  slashReleases: []

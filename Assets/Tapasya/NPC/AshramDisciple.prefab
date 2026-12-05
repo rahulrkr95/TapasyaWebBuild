@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1168475477566340049
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: role
+      value: Tutorial
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: thanks
+      value: You are ready. Sage Jamadagni is near the main hermitage.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: questId
+      value: tutorial
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: reminder
+      value: Try visiting the entrance marker and return to speak with me.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: displayName
+      value: Ashram Disciple
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: objectiveId
+      value: entrance
+      objectReference: {fileID: 0}
+    - target: {fileID: 3616832574806851303, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: introduction
+      value: Welcome, Rama. Use movement and look controls to explore. Visit the
+        entrance marker, then return; use Interact to speak or gather.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 25.05061
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -17
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839671744720429631, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7191389775003073118, guid: 2aae0dee58f67804699423d759501c9a, type: 3}
+      propertyPath: m_Name
+      value: AshramDisciple
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2aae0dee58f67804699423d759501c9a, type: 3}

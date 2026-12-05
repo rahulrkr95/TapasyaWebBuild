@@ -1,0 +1,21 @@
+Arena update verification — 2026-10-23
+
+PASS: Unity compilation, zero errors and warnings.
+PASS: 17 ArenaTigerValidation checks in MeleeEnemyArena Play mode.
+Coverage: full-body starting frame, 12 playable stones, brawler then tiger wave order,
+tiger presence in mixed waves, removal of pack player-input/movement components,
+difficulty between brawler and swordsman, animated bite contact, once-per-swing
+damage, rear parry and target switch, stagger, counter startup, death and pooled reset.
+PASS: Arena game-view capture inspected: tiger material, player, stones visible.
+PASS: ChildhoodAshram Play mode starts with player fully visible; zero tiger enemies.
+Chapter 1 viewport: feet (0.46, 0.09), head (0.45, 0.49).
+
+Camera fix: saved Follow/LookAt references and initial main-camera pose,
+4.5m distance, shoulder offset (0.4,0.15,0), FOV 50 in both scenes.
+Review images: before.png, framing.png, arena-start.png,
+tiger-and-stones.png, chapter1-start.png.
+Tiger-and-stones image uses a temporary Play-mode staging instance.
+All Play-mode staging discarded; Editor left outside Play mode in MeleeEnemyArena.
+
+Lighting was inspected, not baked. Both scenes have a Mixed directional sun and
+one Light Probe Group. Most scenery does not yet have Contribute GI enabled.

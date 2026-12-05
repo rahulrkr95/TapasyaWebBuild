@@ -1,0 +1,94 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:rpg="Tapasya.UI">
+    <ui:Style src="ShastraMobileControls.uss" />
+    <ui:Style src="../../../Resources/GameplayMenu.uss" />
+    <ui:VisualElement name="gameplayRoot" class="gameplay-root" picking-mode="Ignore">
+    <ui:VisualElement name="lookPad" class="touch-pad look-pad" />
+    <ui:VisualElement name="safeArea" class="safe-area" picking-mode="Ignore">
+        <ui:VisualElement name="movementControls" class="movement-controls" picking-mode="Ignore">
+            <ui:VisualElement name="sprintButton" class="sprint-lock">
+                <rpg:CombatIcon show-ring="false" symbol="sprint" class="sprint-icon" picking-mode="Ignore" />
+                <ui:Label name="sprintLabel" text="SPRINT" class="sprint-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label text="^^" class="sprint-track" picking-mode="Ignore" />
+            <ui:VisualElement name="movePad" class="move-pad">
+                <ui:VisualElement class="joystick-inner" picking-mode="Ignore" />
+                <ui:VisualElement name="moveThumb" class="joystick-thumb" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="wave-panel" picking-mode="Ignore">
+            <ui:Label name="waveHeading" text="PREPARE FOR BATTLE" class="wave-heading" picking-mode="Ignore" />
+            <ui:Label name="waveDetail" text="First group incoming" class="wave-detail" picking-mode="Ignore" />
+            <ui:VisualElement name="bossHealth" class="boss-health wave-hidden" picking-mode="Ignore">
+                <ui:VisualElement name="bossTrackOne" class="boss-health-track" picking-mode="Ignore">
+                    <ui:VisualElement name="bossFillOne" class="boss-health-fill" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="bossTrackTwo" class="boss-health-track" picking-mode="Ignore">
+                    <ui:VisualElement name="bossFillTwo" class="boss-health-fill" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="control-guide" picking-mode="Ignore">
+            <ui:Label text="T A P A S Y A" class="title" picking-mode="Ignore" />
+            <ui:VisualElement class="health-heading" picking-mode="Ignore"><ui:Label text="PARASHU" class="hero-name" picking-mode="Ignore" /><ui:Label name="healthText" text="100 / 100" class="health-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="health-track" picking-mode="Ignore"><ui:VisualElement name="healthFill" class="health-fill" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="health-heading devotion-heading" picking-mode="Ignore"><ui:Label text="DEVOTION" class="hero-name" picking-mode="Ignore" /><ui:Label name="devotionText" text="30 / 100" class="health-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="devotion-track" picking-mode="Ignore"><ui:VisualElement name="devotionFill" class="devotion-fill" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:Label name="combatStatus" text="Ready" class="combat-status" picking-mode="Ignore" />
+            <ui:Label name="comboGuide" text="COMBOS: LLL · LLH · LHL · LHH · HLL · HH" class="combat-status" picking-mode="Ignore" />
+            <ui:VisualElement name="weaponButton" class="control-button"><ui:Label name="weaponLabel" text="NEXT ASTRA" picking-mode="Ignore" /><ui:Label text="C / D-PAD UP" class="caption" picking-mode="Ignore" /></ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flow-panel" picking-mode="Ignore">
+            <ui:Label text="DIVINE FLOW" class="flow-heading" picking-mode="Ignore" />
+            <ui:Label name="flowRank" text="Awakening" class="flow-rank" picking-mode="Ignore" />
+            <ui:VisualElement class="flow-track" picking-mode="Ignore"><ui:VisualElement name="flowFill" class="flow-fill" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:Label name="flowChain" text="Vary your attacks" class="flow-chain" picking-mode="Ignore" />
+            <ui:VisualElement class="chain-track" picking-mode="Ignore"><ui:VisualElement name="chainFill" class="chain-fill" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:Label name="flowFeat" text="Stylish kills grant Devotion" class="flow-feat" picking-mode="Ignore" />
+            <ui:Label name="devotionFeedback" class="flow-feat" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="actions" picking-mode="Ignore">
+            <ui:VisualElement name="targetButton" class="control-button target-switch" tooltip="Switch target (Tab / R3)"><rpg:CombatIcon show-ring="false" symbol="target" class="target-icon" picking-mode="Ignore" /><ui:Label text="SWITCH" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="castButton" class="control-button"><ui:Label text="ASTRA" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="interactButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="pickup" class="ability-icon" /><ui:Label name="interactLabel" text="PICK UP" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="jumpButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="jump" class="ability-icon" picking-mode="Ignore" /><ui:Label text="JUMP" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="bowButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="bow" class="ability-icon" /><ui:Label name="bowLabel" text="AIM" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="shootButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="bow" class="ability-icon" /><ui:Label name="shootLabel" text="SHOOT" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="dodgeButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="roll" class="ability-icon" /><ui:Label text="ROLL" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="blockButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="shield" class="ability-icon" /><ui:Label text="BLOCK" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="heavyButton" class="control-button"><rpg:CombatIcon show-ring="false" symbol="cast" class="ability-icon" /><ui:Label text="ASTRA" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="lightButton" class="control-button primary"><rpg:CombatIcon show-ring="false" symbol="axe" class="ability-icon" /><ui:Label text="PARASHU" picking-mode="Ignore" /></ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:Label name="bowAim" text="+" class="bow-aim" picking-mode="Ignore" />
+    <ui:VisualElement name="enemyHealthBars" class="enemy-health-bars" picking-mode="Ignore">
+        <ui:VisualElement name="enemyBar0" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar1" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar2" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar3" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar4" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar5" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar6" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar7" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar8" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+        <ui:VisualElement name="enemyBar9" class="enemy-health-bar hidden" picking-mode="Ignore"><ui:VisualElement name="fill" class="enemy-health-fill" picking-mode="Ignore" /></ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="gameplayMenu" class="menu-layer" picking-mode="Ignore">
+        <ui:Button name="pauseButton" text="II  PAUSE" class="pause-button" />
+        <ui:VisualElement name="menuOverlay" class="menu-overlay hidden">
+            <ui:ScrollView class="menu-card" mode="Vertical">
+                <ui:Label text="T A P A S Y A" class="menu-brand" />
+                <ui:Label name="menuTitle" text="PAUSED" class="menu-title" />
+                <ui:VisualElement class="menu-rule" />
+                <ui:Label name="menuDescription" class="menu-description" />
+                <ui:Button name="resumeButton" text="Resume Battle" class="menu-action primary" />
+                <ui:Button name="cameraSwitchButton" text="Switch to Third Person" class="menu-action hidden" />
+                <ui:Button name="techTreeButton" text="Skills" class="menu-action" />
+                <ui:Button name="restartButton" text="Restart" class="menu-action" />
+                <ui:Button name="mainMenuButton" text="Main Menu" class="menu-action" />
+                <ui:Button name="settingsButton" text="Settings" class="menu-action" />
+                <ui:Label name="menuStatus" class="menu-status" />
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

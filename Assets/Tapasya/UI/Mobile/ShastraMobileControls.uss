@@ -1,0 +1,217 @@
+.safe-area { position: absolute; left: 0; right: 0; top: 0; bottom: 0; color: rgb(255, 243, 223); }
+.control-guide { position: absolute; left: 22px; top: 18px; padding: 10px 14px; background-color: rgba(17, 25, 28, 0.84); border-radius: 10px; font-size: 14px; }
+.title { color: rgb(239, 193, 116); font-size: 18px; -unity-font-style: bold; margin-bottom: 4px; }
+.stick { position: absolute; background-color: rgba(17, 25, 28, 0.58); border-width: 2px; border-color: rgba(255, 243, 223, 0.6); border-radius: 100px; }
+.move-stick { width: 164px; height: 164px; left: 28px; bottom: 38px; }
+.look-stick { width: 138px; height: 138px; right: 28px; bottom: 216px; }
+.thumb { position: absolute; width: 54px; height: 54px; left: 50%; top: 50%; translate: -50% -50%; border-radius: 40px; background-color: rgba(239, 193, 116, 0.75); }
+.stick-label { position: absolute; bottom: 12px; left: 0; right: 0; -unity-text-align: middle-center; font-size: 14px; -unity-font-style: bold; }
+.actions { position: absolute; right: 18px; bottom: 22px; }
+.action-row { flex-direction: row; }
+.control-button { width: 96px; height: 78px; margin: 5px; align-items: center; justify-content: center; background-color: rgba(17, 25, 28, 0.86); border-width: 1px; border-color: rgba(255, 243, 223, 0.6); border-radius: 18px; font-size: 17px; -unity-font-style: bold; }
+.primary { border-color: rgb(239, 193, 116); background-color: rgba(83, 55, 26, 0.9); }
+.caption { font-size: 10px; -unity-font-style: normal; margin-top: 6px; }
+.pressed { background-color: rgb(139, 94, 35); border-color: rgb(255, 220, 153); }
+.compact .control-guide { font-size: 12px; }
+.compact .control-button { width: 82px; height: 78px; margin: 3px; font-size: 15px; }
+.compact .move-stick { width: 142px; height: 142px; left: 20px; }
+.control-guide { width: 300px; padding: 14px 18px; background-color: rgba(15, 20, 27, 0.92); border-width: 1px; border-color: rgb(137, 106, 62); border-radius: 4px; }
+.title { font-size: 20px; color: rgb(237, 203, 142); margin-bottom: 9px; }
+.health-heading { flex-direction: row; justify-content: space-between; margin-bottom: 6px; }
+.hero-name { font-size: 11px; color: rgb(202, 174, 125); -unity-font-style: bold; }
+.health-text { font-size: 11px; color: rgb(231, 213, 185); }
+.health-track { height: 8px; background-color: rgb(55, 24, 29); border-width: 1px; border-color: rgb(131, 73, 66); border-radius: 2px; overflow: hidden; }
+.health-fill { width: 100%; height: 100%; background-color: rgb(185, 58, 56); }
+.combat-status { font-size: 11px; color: rgb(166, 183, 189); margin-top: 9px; }
+.stick { border-color: rgba(202, 166, 101, 0.64); background-color: rgba(15, 20, 27, 0.66); border-width: 2px; }
+.thumb { background-color: rgba(185, 147, 82, 0.72); border-width: 2px; border-color: rgb(232, 201, 146); }
+.stick-label { color: rgb(215, 193, 150); font-size: 11px; }
+.look-stick { bottom: 268px; width: 126px; height: 126px; }
+.control-button { height: 104px; border-radius: 12px; border-width: 1px; border-color: rgb(137, 106, 62); background-color: rgba(15, 20, 27, 0.94); font-size: 12px; color: rgb(236, 215, 181); transition-property: background-color, border-color, scale; transition-duration: 0.12s; }
+.ability-icon { width: 54px; height: 54px; margin-bottom: 4px; }
+.primary { border-color: rgb(220, 173, 89); background-color: rgba(59, 41, 26, 0.94); }
+.caption { font-size: 8px; margin-top: 3px; color: rgb(168, 150, 119); }
+.control-button:hover { background-color: rgb(53, 43, 30); border-color: rgb(223, 191, 130); }
+.control-button.pressed { background-color: rgb(117, 81, 37); border-color: rgb(255, 222, 150); scale: 0.93 0.93; }
+.control-button.active { border-color: rgb(255, 222, 150); background-color: rgb(76, 54, 30); }
+.control-button.unavailable { opacity: 0.5; }
+.control-button:disabled { opacity: 0.5; }
+.bow-aim { position: absolute; left: 50%; top: 50%; translate: -50% -50%; font-size: 30px; color: white; display: none; }
+.compact .control-button { width: 82px; height: 98px; font-size: 11px; }
+.compact .control-guide { width: 254px; }
+#weaponButton { width: 180px; height: 48px; align-self: flex-start; margin-left: 0; }
+#targetButton { width: 96px; height: 104px; border-radius: 12px; }
+
+.devotion-heading { margin-top: 9px; }
+.devotion-track { height: 8px; background-color: rgb(43, 31, 55); border-width: 1px; border-color: rgb(116, 85, 153); border-radius: 2px; overflow: hidden; }
+.devotion-fill { width: 100%; height: 100%; background-color: rgb(189, 145, 235); }
+.wave-panel {
+    position: absolute;
+    top: 24px;
+    left: 36%;
+    right: 25%;
+    background-color: rgba(15, 20, 27, 0.9);
+    border-left-width: 3px;
+    border-left-color: rgb(227, 181, 91);
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.wave-heading { color: rgb(242, 205, 135); font-size: 18px; -unity-font-style: bold; white-space: normal; }
+.wave-detail { color: rgb(231, 234, 240); font-size: 14px; margin-top: 4px; white-space: normal; }
+.gameplay-root, .enemy-health-bars { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.enemy-health-bar.parashu-throw-ready {
+    border-width: 1px;
+    border-color: rgb(255, 220, 83);
+    background-color: rgb(114, 78, 13);
+}
+.enemy-health-bar { position: absolute; width: 64px; height: 8px; background-color: rgba(20, 15, 10, 0.9); padding: 1px; }
+.enemy-health-fill { height: 100%; background-color: rgb(217, 46, 31); }
+.touch-pad { position: absolute; top: 0; bottom: 0; }
+.movement-controls { position: absolute; left: 32px; bottom: 36px; width: 200px; height: 280px; }
+.move-pad {
+    position: absolute; left: 22px; bottom: 0; width: 156px; height: 156px;
+    border-radius: 100px; border-width: 2px; border-color: rgba(255, 255, 255, 0.45);
+    background-color: rgba(20, 24, 28, 0.22);
+}
+.joystick-inner {
+    position: absolute; left: 18px; top: 18px; right: 18px; bottom: 18px;
+    border-radius: 100px; border-width: 1px; border-color: rgba(255, 255, 255, 0.18);
+}
+.joystick-thumb {
+    position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; translate: -50% -50%;
+    border-radius: 100px; border-width: 2px; border-color: rgba(255, 255, 255, 0.75);
+    background-color: rgba(225, 229, 232, 0.3);
+}
+.sprint-lock {
+    position: absolute; width: 70px; height: 70px; translate: -50% -50%; visibility: hidden;
+    border-radius: 100px; border-width: 2px; border-color: rgba(255, 255, 255, 0.5);
+    background-color: rgba(20, 24, 28, 0.3); align-items: center; justify-content: center;
+    color: rgb(242, 242, 242);
+}
+.sprint-icon { width: 36px; height: 36px; }
+.sprint-label { font-size: 10px; -unity-font-style: bold; margin-top: 0; }
+.sprint-track {
+    display: none;
+    position: absolute; left: 65px; bottom: 164px; width: 70px; height: 34px;
+    font-size: 30px; color: rgba(255, 255, 255, 0.5); -unity-text-align: middle-center;
+}
+.sprint-lock.pressed, .sprint-lock.locked { border-color: rgb(255, 218, 102); color: rgb(255, 218, 102); background-color: rgba(151, 117, 30, 0.45); }
+.move-pad.sprinting { border-color: rgba(255, 218, 102, 0.7); }
+.compact .movement-controls { left: 16px; bottom: 24px; width: 168px; height: 240px; }
+.compact .move-pad { left: 16px; width: 136px; height: 136px; }
+.compact .sprint-lock { width: 60px; height: 60px; }
+.compact .sprint-track { left: 49px; bottom: 139px; }
+.look-pad { left: 0; right: 0; }
+.audio-settings { margin-top: 6px; margin-bottom: 4px; color: rgb(220, 207, 179); }
+.audio-settings .unity-base-field__label { min-width: 58px; font-size: 12px; }
+.audio-settings .unity-slider { min-height: 24px; }
+.wave-hidden { display: none; }
+.boss-health { margin-top: 6px; }
+.boss-health-track { height: 8px; margin-top: 3px; background-color: rgb(36, 22, 22); border-width: 1px; border-color: rgb(173, 132, 81); }
+.boss-health-fill { height: 100%; background-color: rgb(164, 45, 38); }
+.bow-actions, .utility-actions { justify-content: flex-end; }
+#shootButton { display: none; }
+
+.target-icon { width: 48px; height: 48px; }
+#targetButton.active { background-color: rgb(76, 54, 30); border-color: rgb(255, 222, 150); }
+.compact #targetButton { width: 82px; height: 98px; }
+.compact .target-icon { width: 38px; height: 38px; }
+.mission-journal { position: absolute; top: 24px; right: 154px; width: 300px; max-height: 46%; }
+.mission-toggle { height: 46px; margin: 0; color: rgb(246, 219, 165); background-color: rgb(40, 31, 23); border-width: 1px; border-color: rgb(178, 136, 71); border-radius: 6px; -unity-font-style: bold; font-size: 13px; }
+.mission-toggle:hover, .mission-toggle:active { background-color: rgb(81, 57, 30); }
+.mission-body { position: absolute; left: 5%; right: 5%; top: 5%; bottom: 5%; padding: 24px 36px; background-color: rgba(25, 18, 12, 0.97); }
+.mission-closed { display: none; }
+.scroll-roller { height: 10px; flex-shrink: 0; margin-left: -5px; margin-right: -5px; border-radius: 5px; border-width: 2px; border-color: rgb(130, 87, 42); background-color: rgb(199, 157, 91); }
+.mission-scroll { flex-grow: 1; flex-shrink: 1; background-color: rgb(226, 203, 157); padding: 20px 30px; border-left-width: 2px; border-right-width: 2px; border-color: rgb(151, 112, 58); }
+.mission-kicker { font-size: 13px; color: rgb(112, 77, 36); margin-bottom: 8px; }
+.mission-title { white-space: normal; font-size: 28px; -unity-font-style: bold; color: rgb(60, 40, 23); margin-bottom: 12px; }
+.mission-objective { white-space: normal; font-size: 18px; color: rgb(68, 49, 29); padding-top: 8px; padding-bottom: 8px; border-top-width: 1px; border-top-color: rgba(112, 77, 36, 0.25); }
+.mission-objective.complete { color: rgb(69, 100, 58); }
+.compact .mission-journal { right: 122px; width: 248px; }
+.mission-close { align-self: flex-end; width: 220px; margin-bottom: 12px; flex-shrink: 0; -unity-text-align: middle-center; padding-top: 8px; padding-bottom: 8px; }
+.mission-quest-heading { font-size: 22px; color: rgb(72, 43, 21); -unity-font-style: bold; white-space: normal; margin-top: 20px; margin-bottom: 8px; }
+.mission-scroll .unity-scroll-view__content-container, #missionObjectives, .mission-quest-heading, .mission-objective, .mission-kicker, .mission-title { flex-shrink: 0; }
+.mission-scroll, .mission-scroll .unity-scroll-view__content-viewport { overflow: hidden; }
+
+.flow-panel { position: absolute; top: 112px; right: 24px; width: 220px; padding: 12px; background-color: rgba(15, 20, 27, 0.85); border-left-width: 3px; border-left-color: rgb(237, 190, 93); }
+.flow-heading { font-size: 10px; color: rgb(235, 198, 132); }
+.flow-rank { font-size: 28px; color: rgb(255, 218, 145); -unity-font-style: bold; }
+.flow-chain { font-size: 13px; margin-top: 6px; color: rgb(255, 240, 211); }
+.flow-feat { font-size: 11px; white-space: normal; margin-top: 5px; color: rgb(202, 193, 176); }
+.flow-track { height: 5px; background-color: rgb(57, 46, 35); }
+.flow-fill { height: 100%; background-color: rgb(237, 190, 93); }
+.chain-track { height: 3px; margin-top: 5px; background-color: rgb(42, 43, 50); }
+.chain-fill { height: 100%; background-color: rgb(155, 199, 245); }
+.compact .flow-panel { width: 180px; top: 100px; right: 12px; padding: 8px; }
+.compact .flow-rank { font-size: 22px; }
+
+.actions > .combat-status { white-space: normal; max-width: 420px; }
+/* Landscape HUD: fixed action slots preserve muscle memory across modes. */
+.safe-area .control-guide { left: 28px; top: 24px; width: 270px; padding: 0; background-color: rgba(12, 18, 18, 0.35); border-width: 0; border-radius: 8px; }
+.safe-area .title, #combatStatus, #comboGuide, #astraSequence, .safe-area .caption { display: none; }
+.safe-area .hero-name { font-size: 14px; }
+.safe-area .health-text { font-size: 13px; }
+.safe-area .health-heading { margin-bottom: 4px; }
+.safe-area .health-track, .safe-area .devotion-track { height: 7px; border-width: 0; border-radius: 5px; }
+.safe-area .devotion-fill { background-color: rgb(91, 190, 198); }
+.safe-area .devotion-heading { margin-top: 9px; }
+.safe-area .movement-controls { left: 96px; bottom: 96px; width: 180px; height: 260px; }
+.safe-area .move-pad { left: 0; bottom: 0; width: 180px; height: 180px; border-width: 1px; border-color: rgba(232, 200, 139, 0.8); background-color: rgba(18, 23, 22, 0.25); }
+.safe-area .joystick-inner { border-color: rgba(232, 200, 139, 0.18); }
+.safe-area .joystick-thumb { width: 64px; height: 64px; border-width: 1px; border-color: rgb(237, 213, 165); background-color: rgba(229, 215, 184, 0.45); }
+.safe-area .sprint-lock { width: 56px; height: 56px; border-width: 1px; border-color: rgb(211, 177, 110); background-color: rgba(18, 23, 22, 0.55); }
+.safe-area .sprint-icon { width: 30px; height: 30px; }
+.safe-area .sprint-label { font-size: 8px; }
+.safe-area .actions { right: 32px; bottom: 38px; width: 410px; height: 454px; }
+.safe-area .control-button { position: absolute; margin: 0; padding: 6px; width: 108px; height: 108px; border-radius: 100px; border-width: 1px; border-color: rgb(218, 184, 119); background-color: rgba(18, 23, 22, 0.58); color: rgb(249, 229, 189); font-size: 13px; align-items: center; justify-content: center; }
+.safe-area .ability-icon { width: 58px; height: 58px; margin-bottom: 2px; }
+.safe-area #lightButton { right: 0; bottom: 0; width: 174px; height: 174px; border-width: 2px; border-color: rgb(239, 204, 138); background-color: rgba(37, 32, 23, 0.65); font-size: 18px; }
+.safe-area #lightButton .ability-icon { width: 90px; height: 90px; }
+/* Block sits just left of the attack buttons. */
+.safe-area #blockButton { right: 300px; bottom: 33px; }
+.safe-area #heavyButton { right: 179px; bottom: 179px; }
+.safe-area #shootButton { right: 33px; bottom: 240px; }
+.safe-area #jumpButton { right: 0; bottom: 366px; width: 88px; height: 88px; font-size: 11px; }
+.safe-area #dodgeButton { right: 231px; bottom: 324px; width: 88px; height: 88px; font-size: 11px; }
+.safe-area #jumpButton .ability-icon, .safe-area #dodgeButton .ability-icon { width: 46px; height: 46px; }
+.safe-area #targetButton { right: 5px; bottom: 180px; width: 62px; height: 54px; padding: 2px; border-radius: 100px; font-size: 9px; }
+.safe-area .target-icon { width: 28px; height: 28px; }
+.safe-area #interactButton { right: 320px; bottom: 150px; }
+.chapter-bow-hud #shootButton { right: 0; bottom: 0; width: 154px; height: 154px; border-width: 2px; font-size: 16px; }
+.chapter-bow-hud #shootButton .ability-icon { width: 76px; height: 76px; }
+.chapter-bow-hud #jumpButton { right: 0; bottom: 170px; }
+.chapter-bow-hud #dodgeButton { right: 172px; bottom: 12px; }
+.chapter-bow-hud #targetButton { right: 109px; bottom: 177px; }
+.safe-area #castButton, .safe-area #bowButton, .safe-area #weaponButton { display: none; }
+.safe-area .control-button.pressed { background-color: rgba(128, 91, 37, 0.9); border-color: rgb(255, 226, 166); }
+.safe-area .flow-panel { left: 28px; right: auto; top: 136px; width: 180px; padding: 8px; border-left-width: 1px; background-color: rgba(18, 23, 22, 0.4); }
+.safe-area .flow-rank { font-size: 18px; }
+.safe-area .flow-chain { font-size: 11px; }
+.safe-area .flow-feat { display: none; }
+.safe-area .wave-panel { top: 24px; left: 32%; right: 27%; padding: 6px 12px; border-left-width: 0; background-color: rgba(18, 23, 22, 0.35); }
+.safe-area .wave-heading { font-size: 17px; -unity-text-align: middle-center; }
+.safe-area .wave-detail { font-size: 12px; -unity-text-align: middle-center; }
+.safe-area .mission-journal { right: 30px; top: 252px; width: 210px; }
+.safe-area .mission-toggle { height: 34px; font-size: 11px; background-color: rgba(18, 23, 22, 0.6); }
+#chapterLocation { position: absolute; top: 24px; left: 30%; right: 28%; align-items: center; }
+#chapterLocationTitle { color: rgb(246, 223, 177); font-size: 20px; -unity-text-align: middle-center; }
+#chapterLocationDetail { color: rgb(204, 199, 170); font-size: 10px; }
+.gameplay-root .pause-button {
+    right: 24px;
+    top: 24px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 30px;
+    font-size: 22px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+.safe-area .level-minimap { position: absolute; right: 84px; top: 24px; width: 180px; padding: 5px; background-color: rgba(18, 23, 22, 0.6); border-width: 1px; border-color: rgb(194, 162, 104); border-radius: 12px; }
+.safe-area .map-overview { width: 168px; height: 168px; overflow: hidden; border-radius: 8px; }
+.safe-area .map-heading { font-size: 10px; -unity-text-align: middle-center; }
+.safe-area .actions { scale: 0.82 0.82; transform-origin: right bottom; }
+.safe-area .movement-controls { scale: 0.85 0.85; transform-origin: left bottom; }
+.safe-area .mission-journal { top: 222px; right: 84px; width: 180px; }

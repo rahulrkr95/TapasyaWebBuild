@@ -1,0 +1,12 @@
+var p=UnityEngine.GameObject.Find("PlayerArmature");if(p==null||p.scene.name!="ForestArena")throw new System.Exception("Open Arena first");if(UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Exit Play mode first");
+var hair=p.GetComponentsInChildren<UnityEngine.SkinnedMeshRenderer>(true).FirstOrDefault(r=>r.name=="SageWavyBun");if(hair==null)throw new System.Exception("Skinned wig not found");
+var head=hair.bones[0];var obj=hair.gameObject;UnityEditor.Undo.RegisterFullObjectHierarchyUndo(obj,"Make wig manually movable");
+// Bake the currently visible fit, then express its vertices in the head coordinate frame.
+var mesh=new UnityEngine.Mesh();hair.BakeMesh(mesh);var vertices=mesh.vertices;for(int i=0;i<vertices.Length;i++)vertices[i]=head.InverseTransformPoint(hair.transform.TransformPoint(vertices[i]));mesh.vertices=vertices;mesh.boneWeights=new UnityEngine.BoneWeight[0];mesh.bindposes=new UnityEngine.Matrix4x4[0];mesh.name="Arena Manually Adjustable Wig";mesh.RecalculateBounds();mesh.RecalculateNormals();mesh.RecalculateTangents();
+var path="Assets/Tapasya/Combat/ArenaCharacter/AdjustableWig.asset";if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Mesh>(path)!=null)throw new System.Exception("Adjustable asset already exists");UnityEditor.AssetDatabase.CreateAsset(mesh,path);
+var mats=hair.sharedMaterials;var shadow=hair.shadowCastingMode;var receive=hair.receiveShadows;
+UnityEditor.Undo.DestroyObjectImmediate(hair);UnityEditor.Undo.SetTransformParent(obj.transform,head,"Attach wig to head");obj.transform.localPosition=UnityEngine.Vector3.zero;obj.transform.localRotation=UnityEngine.Quaternion.identity;obj.transform.localScale=UnityEngine.Vector3.one;
+var filter=UnityEditor.Undo.AddComponent<UnityEngine.MeshFilter>(obj);filter.sharedMesh=mesh;var renderer=UnityEditor.Undo.AddComponent<UnityEngine.MeshRenderer>(obj);renderer.sharedMaterials=mats;renderer.shadowCastingMode=shadow;renderer.receiveShadows=receive;
+UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(obj.transform);UnityEditor.EditorUtility.SetDirty(obj);UnityEditor.Selection.activeGameObject=obj;UnityEditor.Tools.current=UnityEditor.Tool.Move;
+UnityEditor.AssetDatabase.SaveAssets();UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(p.scene);UnityEditor.SceneManagement.EditorSceneManager.SaveScene(p.scene);
+return "Arena wig converted and selected. Local position/rotation zero, scale one. Ready for manual alignment.";

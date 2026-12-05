@@ -1,0 +1,34 @@
+.choosing-chapter { justify-content: flex-start; }
+.choosing-chapter .screen-frame { display: none; }
+.choosing-chapter .menu-content { position: absolute; left: 4.5%; top: 3%; bottom: 7%; margin-left: 0; margin-top: 0; width: 56%; max-width: none; min-width: 0; }
+.choosing-chapter .brand { margin-bottom: 14px; flex-shrink: 0; }
+.choosing-chapter .title { font-size: 48px; padding-top: 0; padding-bottom: 0; }
+.choosing-chapter .eyebrow, .choosing-chapter .game-subtitle, .choosing-chapter .title-rule, .choosing-chapter .subtitle { display: none; }
+.choosing-chapter .shade { background-color: rgba(3, 12, 10, 0.22); }
+.choosing-chapter .footer { left: 4.5%; bottom: 3%; }
+.choosing-chapter .art-caption { flex-grow: 1; -unity-text-align: middle-right; }
+.chapter-panel { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.chapter-kicker { flex-direction: row; align-items: center; margin-bottom: 4px; flex-shrink: 0; }
+.chapter-eyebrow { font-size: 13px; color: #deb86d; margin-left: 0; }
+.chapter-rule { height: 1px; width: 180px; margin-left: 18px; background-color: #9c8049; }
+.choosing-chapter .chapter-heading { font-size: 37px; color: #f6e8ca; margin: 0; white-space: normal; flex-shrink: 0; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.chapter-intro { font-size: 17px; color: #dedccc; margin: 4px 0 22px; flex-shrink: 0; }
+.choosing-chapter .chapter-list { flex-direction: row; flex-grow: 1; flex-shrink: 1; min-height: 0; height: auto; margin-bottom: 0; }
+.chapter-card { flex-grow: 1; flex-basis: 0; flex-shrink: 1; align-items: stretch; justify-content: flex-start; padding: 0; margin: 0; border-width: 1px; border-radius: 10px; overflow: hidden; background-color: #0b1712; border-color: #77755b; color: #f5e8ca; white-space: normal; }
+.chapter-available { margin-right: 18px; border-width: 2px; border-color: #d9b76a; }
+.chapter-available:hover, .chapter-available:focus { border-color: #ffe5a1; background-color: #15271d; }
+.chapter-available:active { border-color: #fff2cb; background-color: #243526; }
+.chapter-card:disabled { opacity: 1; color: #dedbc9; }
+.chapter-art { flex-grow: 1; flex-shrink: 1; min-height: 90px; -unity-background-scale-mode: scale-and-crop; }
+.ashram-art { background-image: url("project://database/Assets/Tapasya/UI/MainMenu/ChapterAshram.png"); }
+.tapasya-art { background-image: url("project://database/Assets/Tapasya/UI/MainMenu/ChapterTapasya.png"); -unity-background-image-tint-color: #9baba1; }
+.chapter-badge { position: absolute; top: 14px; right: 14px; padding: 6px 10px; border-radius: 3px; background-color: #e3b657; color: #201d11; font-size: 11px; -unity-font-style: bold; }
+.chapter-copy { padding: 15px 17px 17px; min-height: 174px; flex-shrink: 0; }
+.chapter-number { font-size: 12px; color: #dab46b; margin: 0 0 7px; }
+.chapter-title { font-size: 27px; color: #f6e8ca; margin: 0 0 7px; white-space: normal; -unity-font-definition: url("project://database/Assets/Tapasya/UI/TechTree/Resources/TechTreeDisplay.ttf"); }
+.chapter-description { font-size: 13px; color: #d0d1c2; margin: 0; min-height: 36px; white-space: normal; }
+.chapter-action { min-height: 43px; margin: 14px 0 0; border-radius: 4px; background-color: #ddb153; color: #211b0c; font-size: 19px; -unity-font-style: bold; -unity-text-align: middle-center; }
+.chapter-available:hover .chapter-action, .chapter-available:focus .chapter-action { background-color: #f0ca76; }
+.chapter-unlock { min-height: 43px; margin: 14px 0 0; color: #b7bcaa; font-size: 12px; -unity-text-align: middle-left; white-space: normal; }
+.choosing-chapter .chapters-back { align-self: flex-start; min-height: 36px; margin: 18px 0 0; padding: 2px 0; background-color: transparent; border-width: 0; color: #eadcba; font-size: 16px; flex-shrink: 0; }
+.choosing-chapter .chapters-back:hover, .choosing-chapter .chapters-back:focus { color: #ffdf94; background-color: rgba(15, 30, 22, 0.8); }

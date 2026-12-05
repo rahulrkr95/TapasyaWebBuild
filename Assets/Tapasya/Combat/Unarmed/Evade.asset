@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8eaf226563744b4090a40e5b414f1c5, type: 3}
+  m_Name: Evade
+  m_EditorClassIdentifier: Assembly-CSharp::Tapasya.Combat.CombatMove
+  animationClip: {fileID: 7400000, guid: 4cbaaa4e4446a584e85fca4c0cb78e7f, type: 2}
+  stateName: Base Layer.Combat.Dodge
+  animationSlot: {fileID: -203655887218126122, guid: 8c1439288d4ff64418043c3449e7f8c4, type: 3}
+  playbackSpeed: 1.5
+  damage: 0
+  heavyAttack: 0
+  cooldown: 0.35
+  hitStart: 0.25
+  hitEnd: 0.5
+  additionalDamageWindows: []
+  comboStart: 0.45
+  comboEnd: 0.85
+  invulnerableStart: 0.1
+  invulnerableEnd: 0.65
+  dodgeDistance: 3
+  dodgeBackwardClip: {fileID: 0}
+  dodgeLeftClip: {fileID: 0}
+  dodgeRightClip: {fileID: 0}
+  unblockable: 0
+  dualAxes: 0
+  inPlace: 1
+  useBodyHitbox: 0
+  hitBone: 6
+  bodyHitCenter: {x: 0, y: 0, z: 0}
+  bodyHitHalfExtents: {x: 0.22, y: 0.22, z: 0.28}
+  knockbackDistance: 0
+  knockbackDuration: 0.2
+  knockdownDuration: 0

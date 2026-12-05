@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="GameSettings.uss" />
+    <ui:VisualElement name="settingsOverlay" class="settings-overlay">
+        <ui:ScrollView class="settings-scroll">
+            <ui:VisualElement class="settings-card">
+                <ui:Label text="T A P A S Y A" class="settings-brand" />
+                <ui:Label text="SETTINGS" class="settings-title" />
+                <ui:Label text="CAMERA" class="settings-section" />
+                <ui:Toggle name="invertCameraX" label="Invert horizontal camera" />
+                <ui:Toggle name="invertCameraY" label="Invert vertical camera" />
+                <ui:Label text="Applies to mouse, controller and touch look." class="settings-hint" />
+                <ui:Label text="AUDIO" class="settings-section" />
+                <ui:Slider name="musicVolume" label="Music" low-value="0" high-value="1" />
+                <ui:Label name="musicValue" class="settings-value" />
+                <ui:Slider name="effectsVolume" label="Sound effects" low-value="0" high-value="1" />
+                <ui:Label name="effectsValue" class="settings-value" />
+                <ui:Label text="Changes are saved automatically." class="settings-hint" />
+                <ui:Button name="closeSettings" text="Done" class="settings-done" />
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

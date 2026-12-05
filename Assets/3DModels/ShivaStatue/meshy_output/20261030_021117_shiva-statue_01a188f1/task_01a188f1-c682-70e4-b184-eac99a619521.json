@@ -1,0 +1,23 @@
+{
+  "id": "01a188f1-c682-70e4-b184-eac99a619521",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3438092821,
+  "prompt": "Complete seated Lord Shiva statue carved from dark basalt, meditating cross-legged on a lotus pedestal, serene face, jata topknot with crescent moon, cobra around neck, third eye, trident beside him. Traditional Indian temple sculpture, dignified correct anatomy, two arms, symmetrical stable sculpture, single freestanding stone statue, no scenery, no background, full pedestal visible.",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1793298911530,
+  "progress": 100,
+  "started_at": 1793298911538,
+  "finished_at": 1793298980671,
+  "task_error": null,
+  "model_urls": {
+    "fbx": "https://assets.meshy.ai/45277609-4fb6-4136-9184-0ceb099553b8/tasks/01a188f1-c682-70e4-b184-eac99a619521/output/model.fbx?Expires=4946832000&Signature=FvxoLXSyzeR3SrQjixmz7uurhDWlT5~NtzjiiK4serkCQgjgxsQ1b7HsVI-CwK~7i~v3QeM3Oq4JFIxX3~5eZL04DYs5nTXrKiXzAFX7uEY583QF7mDYUtnY6M9O1psNku72WKNEEqesaDK963~R1bBnViAALQKZ0ahJFEfZ2OGLreYgcmKoeoFPBWixCX26TmRH5IY7CzhbxT8Jpsclu0EdysJP-GH6V6qq7HzZppmXx-zHFDfEl8DxtCZ08pMlJ4mm8WCwui2qgkIvL0QghkkZHZdNdWxAc9QoTiexvQcojAJm8JzdX2uWw1WmNKrkN-x04wMZP5MiClw9s6tmHw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/45277609-4fb6-4136-9184-0ceb099553b8/tasks/01a188f1-c682-70e4-b184-eac99a619521/output/preview.png?Expires=4946832000&Signature=iWxSY9DpL-Qo4cbCOUKtj3G3BS9bgdoqGahwhF0ZHoW5hjCmQWekYAzMTv-0Rjk4bFLgIFmmH5hipWbO4ylAVBiYWf6Qexxf8WdJqZbTxfa1~vIFz17sOSFesrgDSQqzcdApPhzvLhQvnoqPF8ibLG9jR17WlGy8-7iVVuAiw~eFmyh-W-vpwjLXQkaHWpRz3tdvk4yQ9rBq2qPs99BWAs6hdm4xTNb-w4ldhNa15hyfJnCVTaeqIV~wenPgbHnAkblN7OzY6arJz6Pd4D4JhEiVmTGz0H8mFEXNudCS4WjgpKgyY30uNRlF0iNP15OhdC87OvygqbJel-O6SXWH5A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20
+}

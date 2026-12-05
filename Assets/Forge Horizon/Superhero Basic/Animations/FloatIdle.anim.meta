@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 75ab784bda034f8f80452ceb834373da
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 323395
+  packageName: Superhero Basic
+  packageVersion: 2.0.0
+  assetPath: Assets/Forge Horizon/Superhero Basic/Animations/FloatIdle.anim
+  uploadId: 1048464
